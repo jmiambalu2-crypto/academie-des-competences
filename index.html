@@ -1,0 +1,1693 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Académie des Compétences | Formations professionnelles à Kinshasa</title>
+<meta name="description" content="Académie des Compétences, centre de formation professionnelle à Kinshasa : Data Analyst, réseaux, programmation, bases de données, télésurveillance, VoIP et Excel. Découvrez les programmes, les tarifs et réservez votre place en ligne.">
+<meta name="theme-color" content="#030A1A">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_CD">
+<meta property="og:title" content="Académie des Compétences | Formations professionnelles à Kinshasa">
+<meta property="og:description" content="10 formations professionnelles, rentrée le 1er février 2027. Consultez les programmes et réservez votre place en ligne.">
+<meta property="og:image" content="assets/img/logo-a.png">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="apple-touch-icon" href="assets/img/seal.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+<style>
+/* ==========================================================================
+   Académie des Compétences : feuille de style
+   Concept : un institut qui s'ouvre comme une invitation. Bleu marine profond
+   pour la confiance, or pour l'excellence, terracotta réservé à l'enveloppe.
+   ========================================================================== */
+:root{
+  color-scheme:light;
+  --navy-950:#030A1A; --navy-900:#061230; --navy-800:#0A1F4D; --navy-700:#12306E;
+  --blue:#2B6BFF; --blue-soft:#E3ECFF;
+  --emerald:#12A67A; --emerald-deep:#0B7C5A; --emerald-soft:#DAF5EC;
+  --gold:#E2B24A; --gold-deep:#A87A1F; --gold-soft:#FBF1D6;
+  --terra:#C0623B; --terra-deep:#8E3F20;
+  --paper:#F4F6FB; --white:#FFFFFF; --ink:#0C1530; --ink-2:#47526C; --line:#DCE2EE;
+  --on-dark:#E8EEFF; --on-dark-2:#A9B6D6;
+  --f-display:'Fraunces',Georgia,'Times New Roman',serif;
+  --f-body:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;
+  --r:16px; --r-lg:24px;
+  --sh-1:0 1px 2px rgba(6,18,48,.06),0 10px 28px -14px rgba(6,18,48,.22);
+  --sh-2:0 24px 60px -24px rgba(6,18,48,.45);
+  --ease:cubic-bezier(.2,.7,.2,1);
+  --hdr-h:68px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--hdr-h) + 12px);-webkit-text-size-adjust:100%}
+html.intro-lock,html.intro-lock body,html.modal-open,html.modal-open body{overflow:hidden}
+html.intro-lock body{touch-action:none;overscroll-behavior:none}
+body{margin:0;background:var(--white);color:var(--ink);font:400 1rem/1.65 var(--f-body);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:70;background:var(--navy-950)}
+img,svg,video{max-width:100%;display:block}
+img{height:auto}
+a{color:inherit}
+h1,h2,h3,p,ul,ol,figure,blockquote{margin:0}
+ul,ol{padding:0;list-style:none}
+button{font:inherit;color:inherit;cursor:pointer}
+[hidden]{display:none!important}
+.ic{width:1.15em;height:1.15em;flex:none}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:fixed;left:12px;top:-60px;z-index:200;background:var(--gold);color:var(--navy-950);padding:10px 16px;border-radius:10px;font-weight:700;transition:top .2s}
+.skip:focus{top:calc(10px + env(safe-area-inset-top,0px))}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+.wrap{width:100%;max-width:1200px;margin-inline:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.section{padding-block:clamp(64px,9vw,120px);position:relative}
+.section--dark{background:linear-gradient(170deg,var(--navy-900),var(--navy-950));color:var(--on-dark)}
+
+/* ---------- Titres et textes ---------- */
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.eyebrow::before{content:"";width:28px;height:2px;background:currentColor;border-radius:2px}
+.eyebrow--dark{color:var(--gold-deep)}
+.h2{font-family:var(--f-display);font-weight:800;font-size:clamp(1.9rem,4.4vw,3.1rem);line-height:1.1;letter-spacing:-.01em;text-wrap:balance;color:var(--navy-900)}
+.section--dark .h2{color:#fff}
+.lead{font-size:clamp(1.02rem,1.5vw,1.18rem);color:var(--ink-2);max-width:60ch}
+.sub{font-size:1.1rem;color:var(--ink-2);max-width:56ch;margin-inline:auto}
+.section--dark .sub{color:var(--on-dark-2)}
+.sec-head{display:grid;gap:16px;justify-items:center;text-align:center;margin-bottom:clamp(36px,5vw,64px)}
+.sec-head .h2{max-width:20ch}
+.gold{color:var(--gold)}
+@supports (-webkit-background-clip:text) or (background-clip:text){
+  .gold,.gold .w>span{background:linear-gradient(100deg,#F6D98B 0%,#E2B24A 45%,#B98621 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
+  .gold.has-split{background:none}
+}
+
+/* ---------- Boutons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 26px;border-radius:999px;border:2px solid transparent;font-weight:700;font-size:.98rem;line-height:1.2;text-decoration:none;cursor:pointer;transition:transform .25s var(--ease),box-shadow .25s var(--ease),background-color .25s,color .25s,border-color .25s;-webkit-tap-highlight-color:transparent}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(0)}
+.btn--sm{padding:10px 18px;font-size:.9rem}
+.btn--gold{background:linear-gradient(135deg,#F2CB72,#E2B24A 55%,#C9962F);color:var(--navy-950);box-shadow:0 10px 26px -10px rgba(226,178,74,.7)}
+.btn--gold:hover{box-shadow:0 16px 34px -10px rgba(226,178,74,.85)}
+.btn--ghost{border-color:rgba(255,255,255,.4);color:#fff;background:rgba(255,255,255,.04)}
+.btn--ghost:hover{background:rgba(255,255,255,.12);border-color:#fff}
+.btn--navy{background:var(--navy-800);color:#fff;box-shadow:0 10px 24px -12px rgba(10,31,77,.8)}
+.btn--navy:hover{background:var(--navy-700)}
+.btn--emerald{background:var(--emerald);color:#fff;box-shadow:0 10px 24px -12px rgba(18,166,122,.8)}
+.btn--emerald:hover{background:var(--emerald-deep)}
+.btn--outline{border-color:var(--line);background:#fff;color:var(--navy-800)}
+.btn--outline:hover{border-color:var(--navy-800)}
+.linkbtn{background:none;border:0;padding:0;text-decoration:underline;text-underline-offset:3px;color:inherit}
+.linkbtn:hover{color:var(--gold)}
+
+/* ==========================================================================
+   ENVELOPPE D'OUVERTURE
+   ========================================================================== */
+.intro{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:max(16px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) max(16px,env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));overflow:hidden;transition:opacity .85s ease,visibility .85s}
+.intro__bg{position:absolute;inset:0;background:
+  radial-gradient(70% 55% at 50% 40%,rgba(43,107,255,.22),transparent 70%),
+  radial-gradient(50% 40% at 50% 100%,rgba(226,178,74,.12),transparent 70%),
+  linear-gradient(180deg,var(--navy-900),var(--navy-950))}
+.intro__bg::after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1.5px);background-size:34px 34px;mask-image:radial-gradient(60% 60% at 50% 45%,#000,transparent);-webkit-mask-image:radial-gradient(60% 60% at 50% 45%,#000,transparent)}
+.intro.is-leaving{opacity:0;visibility:hidden}
+.intro__stage{position:relative;display:grid;justify-items:center;gap:clamp(22px,4vh,38px);--w:min(86vw,600px)}
+.envelope{position:relative;width:var(--w);height:calc(var(--w)*.64);perspective:1400px;margin-top:clamp(70px,16vh,150px);transition:transform .9s var(--ease)}
+.envelope::after{content:"";position:absolute;left:6%;right:6%;bottom:-26px;height:34px;background:radial-gradient(closest-side,rgba(0,0,0,.55),transparent);filter:blur(6px);z-index:-1}
+.env-back,.env-pocket,.env-flap,.env-card{position:absolute}
+.env-back{inset:0;border-radius:10px;background:
+  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .08 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E"),
+  linear-gradient(180deg,#8E3F20,#A24D2B);z-index:0;box-shadow:0 30px 60px -20px rgba(0,0,0,.6)}
+/* carte d'invitation (cachée dans l'enveloppe) */
+.env-card{left:6%;right:6%;top:9%;height:86%;z-index:2;border-radius:8px;transition:transform 1.05s var(--ease),box-shadow .9s,z-index 0s}
+.env-card__in{position:relative;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:4% 6%;text-align:center;border-radius:8px;background:linear-gradient(170deg,var(--navy-800),var(--navy-950));border:1px solid rgba(226,178,74,.65);box-shadow:inset 0 0 0 5px var(--navy-950),inset 0 0 0 6px rgba(226,178,74,.45);overflow:hidden}
+.env-card__logo{width:min(56%,300px);margin-bottom:2%}
+.env-card__k,.env-card__t,.env-card__d{opacity:0;transform:translateY(8px);transition:opacity .7s ease,transform .7s ease}
+.env-card__k{font-size:clamp(.62rem,1.8vw,.78rem);font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.env-card__t{font-family:var(--f-display);font-weight:600;font-size:clamp(.95rem,3.2vw,1.45rem);line-height:1.2;color:#fff;transition-delay:.1s}
+.env-card__d{font-size:clamp(.66rem,1.9vw,.82rem);color:var(--on-dark-2);margin-top:2%;transition-delay:.2s}
+.env-card__in::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,rgba(255,255,255,.22) 50%,transparent 65%);transform:translateX(-120%)}
+/* poche avant */
+.env-pocket{inset:0;z-index:3;border-radius:10px;overflow:hidden;transition:opacity .8s ease .1s}
+.pk{position:absolute;inset:0}
+.pk--l{background:linear-gradient(120deg,#C96A42,#B35A36);clip-path:polygon(0 0,50% 50%,0 100%)}
+.pk--r{background:linear-gradient(240deg,#C96A42,#B35A36);clip-path:polygon(100% 0,50% 50%,100% 100%)}
+.pk--b{background:linear-gradient(180deg,#BE5E37,#A24D2B);clip-path:polygon(0 100%,50% 46%,100% 100%)}
+.pk--b::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,.14),transparent 30%)}
+/* rabat */
+.env-flap{left:0;top:0;width:100%;height:55%;z-index:4;transform-origin:50% 0;transform-style:preserve-3d;transition:transform .95s cubic-bezier(.45,.05,.25,1),z-index 0s .45s}
+.fl{position:absolute;inset:0;clip-path:polygon(0 0,100% 0,50% 100%);backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.fl--front{background:linear-gradient(180deg,#D77A50,#C0623B 70%,#B45733)}
+.fl--back{background:linear-gradient(180deg,#7E361A,#99451F);transform:rotateX(180deg)}
+/* cachet */
+.env-seal{position:absolute;left:50%;top:55%;width:calc(var(--w)*.2);aspect-ratio:1;transform:translate(-50%,-50%);z-index:6;border:0;border-radius:50%;padding:0;background:conic-gradient(from 210deg,#F6D98B,#B98621,#F2CB72,#8E6416,#F6D98B);padding:4px;box-shadow:0 8px 18px rgba(0,0,0,.45),inset 0 0 0 2px rgba(255,255,255,.25);cursor:pointer;transition:opacity .75s ease,transform .75s var(--ease);-webkit-tap-highlight-color:transparent}
+.env-seal img{width:100%;height:100%;border-radius:50%;object-fit:cover;background:#000}
+.env-seal::before{content:"";position:absolute;inset:-7px;border-radius:50%;border:2px solid rgba(226,178,74,.5);animation:sealPulse 2.2s ease-out infinite}
+@keyframes sealPulse{0%{transform:scale(.92);opacity:.9}100%{transform:scale(1.35);opacity:0}}
+.env-seal:hover{transform:translate(-50%,-50%) scale(1.06)}
+.intro__btn{display:inline-flex;align-items:center;gap:12px;padding:16px 28px;border-radius:999px;border:0;background:linear-gradient(135deg,#F6D98B,#E2B24A 55%,#C9962F);color:var(--navy-950);font-weight:700;font-size:clamp(.92rem,2.6vw,1.05rem);box-shadow:0 14px 34px -12px rgba(226,178,74,.75);transition:transform .3s var(--ease),opacity .6s ease;text-align:center;-webkit-tap-highlight-color:transparent}
+.intro__btn:hover{transform:translateY(-2px)}
+.intro__hint{font-size:.82rem;color:var(--on-dark-2);letter-spacing:.04em;transition:opacity .6s ease}
+/* séquence */
+.intro.is-opening .env-seal{opacity:0;transform:translate(-50%,-50%) scale(1.3);pointer-events:none}
+.intro.is-opening .env-seal::before{animation:none}
+.intro.is-opening .intro__btn,.intro.is-opening .intro__hint{opacity:0;pointer-events:none}
+.intro.is-open .env-flap{transform:rotateX(180deg);z-index:1}
+.intro.is-card-out .env-card{transform:translateY(-58%)}
+.intro.is-card-open .env-pocket,.intro.is-card-open .env-back,.intro.is-card-open .env-flap{opacity:0;transition:opacity .75s ease}
+.intro.is-card-open .envelope::after{opacity:0}
+.intro.is-card-open .env-card{z-index:8;transform:translateY(-6%) scale(1.42);box-shadow:0 40px 90px -20px rgba(0,0,0,.75),0 0 80px rgba(226,178,74,.3)}
+.intro.is-card-open .env-card__k,.intro.is-card-open .env-card__t,.intro.is-card-open .env-card__d{opacity:1;transform:none}
+.intro.is-card-open .env-card__in::after{transform:translateX(120%);transition:transform 1.2s ease .3s}
+@media (max-width:560px){ .intro.is-card-open .env-card{transform:translateY(-4%) scale(1.14)} }
+.intro.is-instant,.intro.is-instant *{transition-duration:.01s!important;transition-delay:0s!important;animation:none!important}
+
+/* ==========================================================================
+   EN-TÊTE
+   ========================================================================== */
+.hdr{position:sticky;top:env(safe-area-inset-top,0px);z-index:60;background:rgba(3,10,26,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.08);transition:background .3s,box-shadow .3s}
+.hdr.is-scrolled{background:rgba(3,10,26,.94);box-shadow:0 10px 30px -18px rgba(0,0,0,.7)}
+.hdr__in{height:var(--hdr-h);display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff;min-width:0}
+.brand img{width:42px;height:42px;border-radius:50%;flex:none}
+.brand__t{font-family:var(--f-display);font-weight:600;font-size:1.05rem;line-height:1.1;white-space:nowrap}
+.brand__t b{display:block;color:var(--gold);font-weight:800}
+.nav{display:flex;align-items:center;gap:clamp(12px,2vw,26px)}
+.nav a:not(.btn){text-decoration:none;color:var(--on-dark);font-weight:500;font-size:.93rem;padding:6px 2px;position:relative}
+.nav a:not(.btn)::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
+.nav a:not(.btn):hover::after,.nav a.is-active::after{transform:scaleX(1)}
+.burger{display:none;width:46px;height:46px;border-radius:12px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.05);position:relative}
+.burger span{position:absolute;left:12px;right:12px;height:2px;background:#fff;border-radius:2px;transition:transform .3s var(--ease),opacity .2s}
+.burger span:nth-child(1){top:16px}.burger span:nth-child(2){top:22px}.burger span:nth-child(3){top:28px}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+@media (max-width:980px){
+  .burger{display:block}
+  .nav{position:fixed;left:0;right:0;top:calc(var(--hdr-h) + env(safe-area-inset-top,0px));flex-direction:column;align-items:stretch;gap:0;padding:12px max(16px,env(safe-area-inset-right,0px)) 22px max(16px,env(safe-area-inset-left,0px));background:rgba(3,10,26,.98);border-bottom:1px solid rgba(255,255,255,.1);transform:translateY(-12px);opacity:0;visibility:hidden;transition:transform .3s var(--ease),opacity .25s,visibility .25s;max-height:calc(100vh - var(--hdr-h));overflow:auto}
+  .nav.is-open{transform:none;opacity:1;visibility:visible}
+  .nav a:not(.btn){padding:15px 4px;font-size:1.05rem;border-bottom:1px solid rgba(255,255,255,.07)}
+  .nav a:not(.btn)::after{display:none}
+  .nav__cta{margin-top:14px;padding:14px}
+}
+@media (max-width:420px){.brand__t{font-size:.95rem}}
+
+/* ==========================================================================
+   HERO
+   ========================================================================== */
+.hero{position:relative;overflow:hidden;color:#fff;background:linear-gradient(165deg,var(--navy-950),var(--navy-900) 55%,var(--navy-800));padding-block:clamp(44px,7vw,96px) clamp(60px,8vw,110px)}
+.hero__bg{position:absolute;inset:0;pointer-events:none}
+.orb{position:absolute;border-radius:50%;filter:blur(60px);will-change:transform}
+.orb--1{width:46vw;height:46vw;max-width:620px;max-height:620px;right:-10%;top:-18%;background:rgba(43,107,255,.38)}
+.orb--2{width:36vw;height:36vw;max-width:480px;max-height:480px;left:-10%;bottom:-20%;background:rgba(18,166,122,.22)}
+.gridlines{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(70% 70% at 70% 30%,#000,transparent);-webkit-mask-image:radial-gradient(70% 70% at 70% 30%,#000,transparent)}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,transparent,var(--gold),transparent);opacity:.7}
+.hero__inner{position:relative;display:grid;gap:clamp(36px,5vw,64px);align-items:center}
+@media (min-width:960px){.hero__inner{grid-template-columns:1.12fr .88fr}}
+.hero__text{display:grid;gap:22px;justify-items:start;min-width:0}
+.hero-title{font-family:var(--f-display);font-weight:800;font-size:clamp(2.5rem,6.4vw,4.7rem);line-height:1.02;letter-spacing:-.02em;text-wrap:balance}
+.hero__slogan{font-size:clamp(1.08rem,2vw,1.35rem);color:var(--on-dark);max-width:44ch;line-height:1.5}
+.hero__quote{font-family:var(--f-display);font-style:italic;font-weight:600;font-size:clamp(1rem,1.8vw,1.2rem);color:var(--gold);padding-left:18px;border-left:3px solid var(--gold);max-width:44ch}
+.hero__cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:6px}
+.hero__facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.hero__facts li{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);font-size:.86rem;color:var(--on-dark)}
+.hero__facts .ic{color:var(--gold)}
+.hero__side{display:grid;gap:22px;justify-items:center;min-width:0}
+.hero__logo{width:min(340px,70%);filter:drop-shadow(0 0 40px rgba(226,178,74,.18))}
+.cdcard{width:100%;max-width:520px;padding:clamp(20px,3vw,30px);border-radius:var(--r-lg);background:linear-gradient(160deg,rgba(255,255,255,.1),rgba(255,255,255,.03));border:1px solid rgba(255,255,255,.16);box-shadow:var(--sh-2);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);text-align:center;position:relative}
+.cdcard::before{content:"";position:absolute;left:24px;right:24px;top:-1px;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.cdcard__k{font-size:.74rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.cdcard__date{font-family:var(--f-display);font-weight:600;font-size:clamp(1.05rem,2.2vw,1.3rem);margin:6px 0 18px}
+.cd{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(8px,1.6vw,14px)}
+.cd__u{display:grid;gap:2px;padding:14px 4px 10px;border-radius:14px;background:rgba(3,10,26,.55);border:1px solid rgba(255,255,255,.1)}
+.cd__n{font-family:var(--f-display);font-weight:800;font-size:clamp(1.7rem,4.6vw,2.7rem);line-height:1.1;font-variant-numeric:tabular-nums;color:#fff;display:inline-block}
+.cd__n.tick{animation:tick .45s var(--ease)}
+@keyframes tick{0%{transform:translateY(-35%);opacity:.2}100%{transform:none;opacity:1}}
+.cd__l{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--on-dark-2)}
+.cdcard__thanks{font-family:var(--f-display);font-size:1.25rem;font-weight:600;line-height:1.4;color:#fff;padding:6px 0}
+
+/* entrée du hero (après ouverture de l'enveloppe) */
+.js .hero-in{opacity:0;transform:translateY(22px)}
+.site-ready .hero-in{animation:rise .9s var(--ease) both;animation-delay:var(--d,0s)}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+
+/* révélation mot par mot */
+.split .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.12em;margin-bottom:-.12em}
+.split .w>span{display:inline-block;transform:translateY(110%);opacity:0;transition:transform .8s var(--ease),opacity .6s ease;transition-delay:calc(var(--i)*70ms)}
+.split.is-in .w>span{transform:none;opacity:1}
+.no-split .w>span{transform:none;opacity:1}
+
+/* révélation générale */
+.js .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s var(--ease);transition-delay:var(--rd,0s)}
+.js .reveal.is-in{opacity:1;transform:none}
+
+/* ==========================================================================
+   À PROPOS
+   ========================================================================== */
+.about{background:var(--white)}
+.about__grid{display:grid;gap:clamp(36px,5vw,72px);align-items:start}
+@media (min-width:960px){.about__grid{grid-template-columns:1.1fr .9fr}}
+.about__text{display:grid;gap:22px;justify-items:start;min-width:0}
+.pillars{display:grid;gap:14px 22px;margin-top:10px;width:100%}
+@media (min-width:640px){.pillars{grid-template-columns:1fr 1fr}}
+.pillar{display:flex;gap:14px;align-items:flex-start}
+.pillar__ic,.why__ic,.cinfo__ic{display:grid;place-items:center;flex:none;width:46px;height:46px;border-radius:14px;background:var(--gold-soft);color:var(--gold-deep)}
+.pillar__ic .ic{width:24px;height:24px}
+.pillar h3{font-size:1rem;font-weight:700;color:var(--navy-900);line-height:1.3}
+.pillar p{font-size:.92rem;color:var(--ink-2);line-height:1.5;margin-top:2px}
+.about__media{display:grid;grid-template-columns:1fr 1fr;gap:14px;min-width:0}
+.aph{position:relative;overflow:hidden;border-radius:var(--r-lg);box-shadow:var(--sh-1);aspect-ratio:4/5;background:var(--paper)}
+.aph--b{margin-top:34px}
+.aph img{width:100%;height:100%;object-fit:cover;transform:translate3d(0,var(--py,0px),0) scale(1.14);will-change:transform}
+.presentation{grid-column:1/-1;border-radius:var(--r-lg);border:2px dashed var(--line);background:var(--paper);padding:20px;display:flex;gap:16px;align-items:center;color:var(--ink-2);font-size:.95rem}
+.presentation strong{display:block;color:var(--navy-900)}
+.presentation video{width:100%;border-radius:14px;background:#000}
+.presentation--filled{border-style:solid;display:block}
+
+/* ==========================================================================
+   FORMATIONS : frise chronologique
+   ========================================================================== */
+.formations{background:var(--paper)}
+.timeline{position:relative;display:grid;gap:clamp(22px,3vw,34px);padding-left:62px;max-width:1040px;margin-inline:auto}
+.tl__rail{position:absolute;left:19px;top:30px;bottom:30px;width:4px;border-radius:4px;background:var(--line);overflow:hidden}
+.tl__fill{position:absolute;inset:0;border-radius:4px;background:linear-gradient(180deg,var(--blue),var(--emerald) 55%,var(--gold));transform-origin:top;transform:scaleY(0);will-change:transform}
+.tl__item{position:relative}
+.tl__node{position:absolute;left:-62px;top:22px;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:#fff;border:3px solid var(--line);font-weight:800;font-size:.82rem;color:var(--ink-2);transition:border-color .4s,box-shadow .4s,color .4s,background .4s;z-index:1}
+.tl__item.is-lit .tl__node{border-color:var(--gold);background:var(--navy-900);color:var(--gold);box-shadow:0 0 0 7px rgba(226,178,74,.22)}
+.fcard{display:grid;border-radius:var(--r-lg);background:#fff;overflow:hidden;border:1px solid var(--line);box-shadow:var(--sh-1);transition:box-shadow .5s var(--ease),transform .5s var(--ease),border-color .5s}
+.tl__item.is-lit .fcard{border-color:rgba(226,178,74,.75);box-shadow:0 0 0 1px rgba(226,178,74,.4),0 26px 50px -26px rgba(168,122,31,.55);transform:translateY(-3px)}
+@media (min-width:760px){.fcard{grid-template-columns:230px 1fr}}
+.poster{position:relative;overflow:hidden;color:#fff;display:flex;flex-direction:column;justify-content:space-between;gap:14px;padding:20px;min-height:132px;background:linear-gradient(155deg,var(--c1),var(--c2))}
+@media (min-width:760px){.poster{min-height:100%}}
+.poster::before{content:"";position:absolute;inset:0;background:radial-gradient(80% 60% at 100% 0,rgba(255,255,255,.22),transparent 60%)}
+.poster__bg{position:absolute;right:-18%;bottom:-14%;width:78%;height:auto;opacity:.17;color:#fff;stroke-width:1.2}
+.poster__img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.poster__top,.poster__bot{position:relative;display:flex;justify-content:space-between;align-items:flex-end;gap:10px}
+.poster__no{font-family:var(--f-display);font-weight:800;font-size:2.8rem;line-height:.9;letter-spacing:-.03em}
+.poster__tag{font-size:.7rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;opacity:.9}
+.poster__dur{font-size:.8rem;font-weight:700;padding:5px 12px;border-radius:999px;background:rgba(255,255,255,.18);backdrop-filter:blur(4px)}
+.t-blue{--c1:#2B6BFF;--c2:#0A1F4D}.t-navy{--c1:#1B3F8C;--c2:#030A1A}.t-emerald{--c1:#12A67A;--c2:#053F31}.t-gold{--c1:#C8962E;--c2:#5E410C}.t-terra{--c1:#CC6A41;--c2:#5E2610}
+.fcard__body{display:grid;gap:14px;padding:clamp(18px,2.6vw,28px);align-content:start;min-width:0}
+.fcard__title{font-family:var(--f-display);font-weight:800;font-size:clamp(1.25rem,2.4vw,1.65rem);line-height:1.18;color:var(--navy-900);text-wrap:balance}
+.badges{display:flex;flex-wrap:wrap;gap:8px}
+.badge{display:inline-flex;align-items:center;gap:6px;font-size:.76rem;font-weight:700;padding:4px 11px;border-radius:999px;background:var(--emerald-soft);color:var(--emerald-deep)}
+.badge--blue{background:var(--blue-soft);color:#1747B5}
+.badge .ic{width:14px;height:14px}
+.fcard__desc{color:var(--ink-2);font-size:.98rem}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chip{font-size:.78rem;padding:5px 11px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--ink-2);line-height:1.3}
+.chip--more{background:var(--navy-900);border-color:var(--navy-900);color:#fff;font-weight:700}
+.facts{display:flex;flex-wrap:wrap;gap:12px 28px;padding-top:14px;border-top:1px dashed var(--line)}
+.fact{display:grid;gap:0;min-width:0}
+.fact dt{font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2)}
+.fact dd{margin:0;font-weight:800;font-size:1.05rem;color:var(--navy-900)}
+.fact--main dd{color:var(--gold-deep);font-size:1.2rem}
+.facts{margin:0}
+.fcard__btns{display:flex;flex-wrap:wrap;gap:10px}
+
+/* ==========================================================================
+   POURQUOI
+   ========================================================================== */
+.why{overflow:hidden}
+.why::before{content:"";position:absolute;inset:0;background:radial-gradient(50% 40% at 90% 0,rgba(43,107,255,.2),transparent 70%),radial-gradient(40% 40% at 0 100%,rgba(18,166,122,.14),transparent 70%);pointer-events:none}
+.why__grid{position:relative;display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.why__c{display:grid;gap:10px;align-content:start;padding:26px 22px;border-radius:var(--r);background:linear-gradient(165deg,rgba(255,255,255,.08),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.12);transition:transform .35s var(--ease),border-color .35s,background .35s}
+.why__c:hover{transform:translateY(-5px);border-color:rgba(226,178,74,.6)}
+.why__ic{background:rgba(226,178,74,.14);color:var(--gold);width:52px;height:52px;border-radius:16px}
+.why__ic .ic{width:26px;height:26px}
+.why__c h3{font-family:var(--f-display);font-size:1.18rem;font-weight:600;line-height:1.25;color:#fff}
+.why__c p{color:var(--on-dark-2);font-size:.95rem;line-height:1.55}
+
+/* ==========================================================================
+   GALERIE
+   ========================================================================== */
+.gallery{background:var(--white)}
+.vids{display:grid;gap:18px;margin-bottom:clamp(22px,3vw,36px)}
+.vid{position:relative;aspect-ratio:16/9;border-radius:var(--r-lg);overflow:hidden;background:#000;box-shadow:var(--sh-2);max-width:980px;margin-inline:auto;width:100%}
+.vid__poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.vid:hover .vid__poster{transform:scale(1.04)}
+.vid__shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(3,10,26,.1),rgba(3,10,26,.72))}
+.vid__play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:clamp(68px,10vw,96px);aspect-ratio:1;border-radius:50%;border:0;background:linear-gradient(135deg,#F6D98B,#E2B24A 55%,#C9962F);color:var(--navy-950);display:grid;place-items:center;box-shadow:0 14px 40px rgba(0,0,0,.45);transition:transform .3s var(--ease)}
+.vid__play::before{content:"";position:absolute;inset:-10px;border-radius:50%;border:2px solid rgba(246,217,139,.7);animation:sealPulse 2.2s ease-out infinite}
+.vid__play .ic{width:42%;height:42%;margin-left:6%}
+.vid:hover .vid__play{transform:translate(-50%,-50%) scale(1.08)}
+.vid__cap{position:absolute;left:0;right:0;bottom:0;padding:16px clamp(16px,3vw,28px);color:#fff;font-family:var(--f-display);font-weight:600;font-size:clamp(1rem,2.4vw,1.35rem);pointer-events:none}
+.vid video{position:absolute;inset:0;width:100%;height:100%;background:#000}
+.photos{display:grid;gap:12px;grid-template-columns:repeat(2,1fr);grid-auto-rows:clamp(130px,34vw,200px);grid-auto-flow:dense}
+@media (min-width:760px){.photos{grid-template-columns:repeat(4,1fr);grid-auto-rows:clamp(150px,17vw,214px);gap:16px}}
+.ph{position:relative;overflow:hidden;border-radius:var(--r);border:0;padding:0;background:var(--paper);box-shadow:var(--sh-1);cursor:zoom-in;display:block}
+.ph img{width:100%;height:100%;object-fit:cover;transform:translate3d(0,var(--py,0px),0) scale(1.14);will-change:transform;transition:transform .6s var(--ease)}
+.ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(3,10,26,.55));opacity:0;transition:opacity .4s}
+.ph:hover::after,.ph:focus-visible::after{opacity:1}
+.ph__zoom{position:absolute;right:12px;bottom:12px;z-index:1;width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.92);color:var(--navy-900);display:grid;place-items:center;opacity:0;transform:scale(.8);transition:opacity .3s,transform .3s var(--ease)}
+.ph:hover .ph__zoom,.ph:focus-visible .ph__zoom{opacity:1;transform:none}
+.photos .ph:nth-child(1){grid-column:span 2;grid-row:span 2}
+.photos .ph:nth-child(6),.photos .ph:nth-child(7){grid-column:span 2}
+@media (hover:hover){.ph:hover img{transform:translate3d(0,var(--py,0px),0) scale(1.22)}}
+
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:120;background:rgba(3,10,26,.94);display:grid;place-items:center;padding:max(60px,calc(env(safe-area-inset-top,0px) + 56px)) max(16px,env(safe-area-inset-right,0px)) max(24px,env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));touch-action:pan-y;animation:fade .25s ease}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.lb__fig{display:grid;gap:12px;justify-items:center;max-width:min(1200px,100%);max-height:100%;min-height:0}
+.lb__fig img{max-height:calc(100vh - 170px);max-height:calc(100dvh - 170px);width:auto;max-width:100%;object-fit:contain;border-radius:10px;box-shadow:0 30px 80px rgba(0,0,0,.6);transition:opacity .25s,transform .35s var(--ease)}
+.lb__fig.is-swap img{opacity:0;transform:scale(.97)}
+.lb__fig figcaption{color:var(--on-dark-2);font-size:.9rem;text-align:center;max-width:70ch}
+.lb__x,.lb__nav{position:absolute;z-index:2;width:50px;height:50px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.1);color:#fff;display:grid;place-items:center;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);transition:background .25s}
+.lb__x:hover,.lb__nav:hover{background:rgba(255,255,255,.22)}
+.lb__x{top:max(14px,calc(env(safe-area-inset-top,0px) + 10px));right:max(14px,env(safe-area-inset-right,0px))}
+.lb__nav{top:50%;transform:translateY(-50%)}
+.lb__nav--p{left:max(10px,env(safe-area-inset-left,0px))}.lb__nav--n{right:max(10px,env(safe-area-inset-right,0px))}
+.lb__x .ic,.lb__nav .ic{width:24px;height:24px}
+@media (max-width:640px){.lb__nav{top:auto;bottom:max(14px,env(safe-area-inset-bottom,0px));transform:none;width:46px;height:46px}.lb__nav--p{left:calc(50% - 56px)}.lb__nav--n{right:calc(50% - 56px)}.lb__fig img{max-height:calc(100vh - 230px);max-height:calc(100dvh - 230px)}}
+
+/* ==========================================================================
+   INSCRIPTION
+   ========================================================================== */
+.reg{overflow:hidden}
+.reg::before{content:"";position:absolute;inset:0;background:radial-gradient(45% 45% at 15% 0,rgba(226,178,74,.14),transparent 70%),radial-gradient(45% 45% at 100% 100%,rgba(43,107,255,.2),transparent 70%);pointer-events:none}
+.steps{position:relative;display:grid;gap:20px;counter-reset:s}
+@media (min-width:900px){.steps{grid-template-columns:1fr 1fr;gap:24px}}
+.step{position:relative;display:grid;gap:14px;align-content:start;padding:clamp(22px,3vw,32px);padding-top:clamp(40px,4vw,46px);border-radius:var(--r-lg);background:linear-gradient(165deg,rgba(255,255,255,.09),rgba(255,255,255,.03));border:1px solid rgba(255,255,255,.14);min-width:0}
+.step__n{position:absolute;left:clamp(22px,3vw,32px);top:-20px;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#F6D98B,#E2B24A);color:var(--navy-950);font-family:var(--f-display);font-weight:800;font-size:1.2rem;box-shadow:0 8px 20px -6px rgba(226,178,74,.7)}
+.step h3{font-family:var(--f-display);font-size:1.35rem;font-weight:600;color:#fff;line-height:1.2}
+.step p{color:var(--on-dark-2);font-size:.97rem}
+.lbl{font-size:.8rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+.select{width:100%;appearance:none;-webkit-appearance:none;padding:15px 48px 15px 16px;border-radius:14px;border:1.5px solid rgba(255,255,255,.25);background:rgba(3,10,26,.6) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='%23E2B24A' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 16px center;color:#fff;font:inherit;font-size:1rem;text-overflow:ellipsis}
+.select option{color:#0C1530;background:#fff}
+.select:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.feebox{display:grid;gap:10px;padding:16px;border-radius:14px;background:rgba(3,10,26,.55);border:1px solid rgba(255,255,255,.12);min-height:92px;align-content:center}
+.feebox__t{font-weight:700;color:#fff;font-size:.98rem;line-height:1.35}
+.feebox__row{display:flex;flex-wrap:wrap;gap:8px 26px}
+.feebox__i{display:grid}
+.feebox__i small{font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--on-dark-2);font-weight:700}
+.feebox__i b{font-family:var(--f-display);font-size:1.35rem;color:var(--gold);line-height:1.2}
+.feebox__i em{font-style:normal;font-weight:600;color:var(--on-dark);font-size:.95rem}
+.feebox__hint{color:var(--on-dark-2);font-size:.93rem}
+.step__btns{display:flex;flex-wrap:wrap;gap:12px}
+.notice{padding:14px 16px;border-radius:14px;background:rgba(226,178,74,.12);border:1px solid rgba(226,178,74,.45);color:var(--on-dark);font-size:.93rem;display:grid;gap:12px}
+.notice .btn{justify-self:start}
+.warn{display:flex;gap:10px;align-items:flex-start;padding:12px 14px;border-radius:12px;background:rgba(226,178,74,.1);border:1px solid rgba(226,178,74,.35);color:var(--on-dark)!important;font-size:.9rem!important}
+.warn .ic{color:var(--gold);margin-top:3px}
+.thanks{font-family:var(--f-display);font-style:italic;font-size:1.05rem;line-height:1.55;color:#fff;padding:2px 0 2px 16px;border-left:3px solid var(--emerald)}
+.embed{position:relative;margin-top:30px;border-radius:var(--r-lg);overflow:hidden;background:#fff;box-shadow:var(--sh-2)}
+.embed iframe{display:block;width:100%;height:min(1500px,150vh);border:0}
+
+/* ==========================================================================
+   CONTACT
+   ========================================================================== */
+.contact{background:var(--paper)}
+.contact__grid{display:grid;gap:24px;align-items:stretch}
+@media (min-width:960px){.contact__grid{grid-template-columns:1fr 1fr}}
+.contact__info{display:grid;gap:18px;align-content:start;min-width:0}
+.cinfo{display:flex;gap:16px;align-items:flex-start;padding:22px;border-radius:var(--r);background:#fff;border:1px solid var(--line);box-shadow:var(--sh-1)}
+.cinfo__ic{width:52px;height:52px;border-radius:16px;background:var(--navy-900);color:var(--gold)}
+.cinfo__ic .ic{width:26px;height:26px}
+.cinfo h3{font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2)}
+.cinfo__v{font-family:var(--f-display);font-weight:800;font-size:clamp(1.25rem,2.6vw,1.55rem);line-height:1.25;color:var(--navy-900);margin:4px 0 12px;overflow-wrap:anywhere;user-select:all}
+.cinfo__btns{display:flex;flex-wrap:wrap;gap:10px}
+.cform{display:grid;gap:14px;padding:clamp(20px,3vw,28px);border-radius:var(--r);background:#fff;border:1px solid var(--line);box-shadow:var(--sh-1)}
+.cform h3{font-family:var(--f-display);font-weight:800;font-size:1.3rem;color:var(--navy-900)}
+.cform h3 small{font-family:var(--f-body);font-weight:500;font-size:.8rem;color:var(--ink-2)}
+.field{display:grid;gap:6px}
+.field label{font-size:.88rem;font-weight:600;color:var(--navy-900)}
+.field label small{font-weight:400;color:var(--ink-2)}
+.field input,.field textarea{width:100%;padding:13px 14px;border-radius:12px;border:1.5px solid var(--line);background:#fff;color:var(--ink);font:inherit;font-size:1rem;resize:vertical;transition:border-color .2s,box-shadow .2s}
+.field input:focus,.field textarea:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 4px rgba(43,107,255,.15)}
+.field.has-err input,.field.has-err textarea{border-color:#C23B3B}
+.err{color:#B02A2A;font-size:.84rem;font-weight:600;min-height:0}
+.err:empty{display:none}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.fine{font-size:.82rem;color:var(--ink-2)}
+.ok{color:var(--emerald-deep);font-weight:600;font-size:.92rem}
+.ok:empty{display:none}
+.contact__map{position:relative;min-height:340px;border-radius:var(--r-lg);overflow:hidden;background:linear-gradient(160deg,var(--navy-800),var(--navy-950));box-shadow:var(--sh-2);display:grid;place-items:center;text-align:center;padding:30px;color:var(--on-dark)}
+.contact__map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.mapph{display:grid;gap:14px;justify-items:center;max-width:32ch}
+.mapph .ic{width:54px;height:54px;color:var(--gold)}
+.mapph strong{font-family:var(--f-display);font-size:1.3rem;color:#fff;line-height:1.3}
+
+/* ==========================================================================
+   PIED DE PAGE
+   ========================================================================== */
+.ftr{background:var(--navy-950);color:var(--on-dark-2);padding-block:clamp(48px,7vw,80px) 28px;position:relative}
+.ftr::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.ftr__grid{display:grid;gap:36px;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))}
+@media (min-width:960px){.ftr__grid{grid-template-columns:1.5fr .8fr 1.3fr 1.2fr}}
+.ftr__brand{display:grid;gap:14px;align-content:start}
+.ftr__brand img{width:min(240px,100%)}
+.ftr__brand p{font-size:.93rem;max-width:36ch}
+.ftr h3{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+.ftr ul{display:grid;gap:9px}
+.ftr a{text-decoration:none;font-size:.93rem;transition:color .2s}
+.ftr a:hover{color:var(--gold)}
+.ftr address{font-style:normal;display:grid;gap:10px;font-size:.93rem}
+.ftr__bar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,255,.1);font-size:.86rem}
+.ftr__legal{display:flex;flex-wrap:wrap;gap:8px 22px}
+.ftr__end{margin-top:26px;text-align:center;font-family:var(--f-display);font-style:italic;font-weight:600;font-size:clamp(1.05rem,2.4vw,1.35rem);color:var(--gold)}
+
+/* bouton WhatsApp flottant */
+.fab{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:55;display:inline-flex;align-items:center;gap:10px;padding:14px;border-radius:999px;background:var(--emerald);color:#fff;text-decoration:none;font-weight:700;box-shadow:0 14px 30px -8px rgba(18,166,122,.7);opacity:0;transform:translateY(20px);pointer-events:none;transition:opacity .5s,transform .5s var(--ease),background .25s}
+.fab .ic{width:26px;height:26px}
+.fab span{display:none}
+@media (min-width:640px){.fab{padding:14px 22px 14px 18px}.fab span{display:inline}}
+.site-ready .fab{opacity:1;transform:none;pointer-events:auto}
+.fab:hover{background:var(--emerald-deep)}
+
+/* ==========================================================================
+   FENÊTRE MODALE (programme, mentions légales)
+   ========================================================================== */
+.modal{position:fixed;inset:0;z-index:110;display:grid;place-items:center;padding:max(12px,env(safe-area-inset-top,0px)) max(12px,env(safe-area-inset-right,0px)) max(12px,env(safe-area-inset-bottom,0px)) max(12px,env(safe-area-inset-left,0px))}
+.modal__backdrop{position:absolute;inset:0;background:rgba(3,10,26,.74);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);animation:fade .25s ease}
+.modal__panel{position:relative;width:min(760px,100%);max-height:min(92vh,100%);overflow:auto;border-radius:var(--r-lg);background:#fff;box-shadow:0 50px 100px -30px rgba(0,0,0,.8);animation:pop .4s var(--ease);overscroll-behavior:contain}
+@keyframes pop{from{opacity:0;transform:translateY(24px) scale(.98)}to{opacity:1;transform:none}}
+.mhead{position:relative;padding:clamp(22px,4vw,32px);padding-right:70px;color:#fff;background:linear-gradient(155deg,var(--c1,#12306E),var(--c2,#030A1A));overflow:hidden}
+.mhead::before{content:"";position:absolute;inset:0;background:radial-gradient(70% 90% at 100% 0,rgba(255,255,255,.2),transparent 60%)}
+.mhead>*{position:relative}
+.mhead__k{font-size:.74rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;opacity:.9}
+.mhead h2{font-family:var(--f-display);font-weight:800;font-size:clamp(1.4rem,3.4vw,2rem);line-height:1.15;margin-top:6px;text-wrap:balance}
+.modal__x{position:absolute;right:14px;top:14px;z-index:3;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:rgba(3,10,26,.35);color:#fff;display:grid;place-items:center;transition:background .2s}
+.modal__x:hover{background:rgba(3,10,26,.7)}
+.modal__x--dark{border-color:var(--line);background:#fff;color:var(--navy-900);position:absolute}
+.mbody{display:grid;gap:22px;padding:clamp(20px,4vw,32px)}
+.mprices{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.mprice{padding:14px 16px;border-radius:14px;background:var(--paper);border:1px solid var(--line)}
+.mprice small{display:block;font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2)}
+.mprice b{font-family:var(--f-display);font-size:1.35rem;color:var(--navy-900);line-height:1.3}
+.mprice--main{background:var(--gold-soft);border-color:#EBCB86}
+.mprice--main b{color:var(--gold-deep)}
+.mbody h3{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-deep);margin-bottom:12px}
+.mlist{display:grid;gap:10px}
+.mlist li{display:flex;gap:12px;align-items:flex-start;color:var(--ink);line-height:1.5}
+.mlist .ic{width:20px;height:20px;margin-top:2px;color:var(--emerald);padding:2px;border-radius:50%;background:var(--emerald-soft);stroke-width:3}
+.mfoot{display:flex;flex-wrap:wrap;gap:12px;padding:0 clamp(20px,4vw,32px) clamp(20px,4vw,32px)}
+.legal h3{font-size:1rem;letter-spacing:0;text-transform:none;color:var(--navy-900);margin:4px 0 6px}
+.legal p{color:var(--ink-2);margin-bottom:6px}
+.todo{background:var(--gold-soft);padding:2px 8px;border-radius:6px;color:var(--gold-deep);font-weight:600}
+.mtitle{font-family:var(--f-display);font-weight:800;font-size:1.5rem;color:var(--navy-900);padding:clamp(22px,4vw,32px) 70px 0 clamp(20px,4vw,32px)}
+@media (max-width:600px){
+  .modal{place-items:end center;padding:0}
+  .modal__panel{border-radius:22px 22px 0 0;max-height:92vh;max-height:92dvh;padding-bottom:env(safe-area-inset-bottom,0px)}
+}
+
+/* ==========================================================================
+   MOUVEMENT RÉDUIT
+   ========================================================================== */
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;transition-delay:0s!important}
+  .js .reveal,.js .hero-in{opacity:1;transform:none}
+  .split .w>span{transform:none;opacity:1}
+  .aph img,.ph img{transform:scale(1.02)!important}
+}
+
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"EducationalOrganization","name":"Académie des Compétences","description":"Centre de formation professionnelle à Kinshasa.","telephone":"+243810412265","address":{"@type":"PostalAddress","streetAddress":"C/Limete, 2ème Rue, Avenue Éléphant","addressLocality":"Kinshasa","addressCountry":"CD"}}
+</script>
+</head>
+<body>
+
+<script>document.documentElement.classList.add('js','intro-lock');</script>
+<noscript><style>#intro{display:none!important}.js .reveal,.js .split .w>span{opacity:1!important;transform:none!important}html.intro-lock,html.intro-lock body{overflow:auto!important}</style></noscript>
+
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<!-- ===================== ENVELOPPE D'OUVERTURE ===================== -->
+<div id="intro" class="intro" role="dialog" aria-modal="true" aria-label="Invitation à l'Académie des Compétences">
+  <div class="intro__bg" aria-hidden="true"></div>
+  <div class="intro__stage">
+    <div class="envelope" id="envelope">
+      <div class="env-back" aria-hidden="true"></div>
+      <div class="env-card" aria-hidden="true">
+        <div class="env-card__in">
+          <img class="env-card__logo" src="assets/img/logo-a.png" alt="" width="600" height="521">
+          <p class="env-card__k">Vous êtes invité(e)</p>
+          <p class="env-card__t">à bâtir votre avenir professionnel</p>
+          <p class="env-card__d">Grande rentrée · <span data-cfg="launch.shortLabel">1er février 2027</span></p>
+        </div>
+      </div>
+      <div class="env-pocket" aria-hidden="true"><i class="pk pk--l"></i><i class="pk pk--r"></i><i class="pk pk--b"></i></div>
+      <div class="env-flap" aria-hidden="true"><span class="fl fl--front"></span><span class="fl fl--back"></span></div>
+      <button type="button" class="env-seal" id="introSeal" aria-label="Ouvrir l'enveloppe">
+        <img src="assets/img/seal.png" alt="" width="210" height="210">
+      </button>
+    </div>
+    <button type="button" class="intro__btn" id="introBtn">
+      <span>Bienvenue à l'Académie des Compétences</span>
+      <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </button>
+    <p class="intro__hint">Touchez le cachet ou le bouton pour ouvrir</p>
+  </div>
+</div>
+
+<!-- ===================== EN-TÊTE ===================== -->
+<header class="hdr" id="top">
+  <div class="wrap hdr__in">
+    <a class="brand" href="#accueil" aria-label="Académie des Compétences, accueil">
+      <img src="assets/img/seal.png" alt="" width="42" height="42">
+      <span class="brand__t">Académie des <b>Compétences</b></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <a href="#apropos">L'Académie</a>
+      <a href="#formations">Formations</a>
+      <a href="#pourquoi">Atouts</a>
+      <a href="#galerie">Galerie</a>
+      <a href="#inscription">Inscription</a>
+      <a href="#contact">Contact</a>
+      <a class="btn btn--gold btn--sm nav__cta" href="#inscription">Réserver ma place</a>
+    </nav>
+    <button type="button" class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Ouvrir le menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="contenu">
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="accueil" aria-labelledby="heroTitle">
+  <div class="hero__bg" aria-hidden="true"><span class="orb orb--1" data-parallax="0.05"></span><span class="orb orb--2" data-parallax="-0.04"></span><span class="gridlines"></span></div>
+  <div class="wrap hero__inner">
+    <div class="hero__text">
+      <p class="eyebrow hero-in" style="--d:.05s">Centre de formation professionnelle · Kinshasa</p>
+      <h1 id="heroTitle" class="split hero-title">Académie des <span class="gold">Compétences</span></h1>
+      <p class="hero__slogan hero-in" style="--d:.45s" data-cfg="slogan"></p>
+      <p class="hero__quote hero-in" style="--d:.6s"><span data-cfg="message"></span></p>
+      <div class="hero__cta hero-in" style="--d:.75s">
+        <a class="btn btn--gold" href="#formations">Découvrir nos formations <svg class="ic" data-icon="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"></svg></a>
+        <a class="btn btn--ghost" href="#inscription">Réserver ma place</a>
+      </div>
+      <ul class="hero__facts hero-in" style="--d:.9s" id="heroFacts"></ul>
+    </div>
+    <div class="hero__side hero-in" style="--d:.35s">
+      <img class="hero__logo" src="assets/img/logo-a.png" alt="Logo de l'Académie des Compétences" width="600" height="521">
+      <div class="cdcard" id="cdCard">
+        <p class="cdcard__k">Prochaine grande rentrée</p>
+        <p class="cdcard__date" data-cfg="launch.label"></p>
+        <div class="cd" id="cd" role="timer" aria-label="Compte à rebours avant la rentrée">
+          <div class="cd__u"><span class="cd__n" data-u="d">00</span><span class="cd__l">Jours</span></div>
+          <div class="cd__u"><span class="cd__n" data-u="h">00</span><span class="cd__l">Heures</span></div>
+          <div class="cd__u"><span class="cd__n" data-u="m">00</span><span class="cd__l">Minutes</span></div>
+          <div class="cd__u"><span class="cd__n" data-u="s">00</span><span class="cd__l">Secondes</span></div>
+        </div>
+        <p class="cdcard__thanks" id="cdThanks" hidden></p>
+        <span class="sr-only" id="cdSr" aria-live="polite"></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== À PROPOS ===================== -->
+<section class="section about" id="apropos" aria-labelledby="aboutTitle">
+  <div class="wrap about__grid">
+    <div class="about__text">
+      <p class="eyebrow eyebrow--dark reveal">À propos de l'Académie</p>
+      <h2 id="aboutTitle" class="split h2">Un espace pour apprendre, se perfectionner et réussir</h2>
+      <p class="lead reveal">L'Académie des Compétences est un espace d'apprentissage, de perfectionnement et de développement professionnel. Chaque formation met l'accent sur la pratique, pour que vous repartiez avec des compétences utilisables dès le premier jour de travail.</p>
+      <ul class="pillars">
+        <li class="pillar reveal"><span class="pillar__ic" data-icon="monitor"></span><div><h3>Formation pratique</h3><p>Des séances centrées sur la manipulation des outils, pas seulement la théorie.</p></div></li>
+        <li class="pillar reveal"><span class="pillar__ic" data-icon="compass"></span><div><h3>Accompagnement des apprenants</h3><p>Un suivi pédagogique tout au long du parcours.</p></div></li>
+        <li class="pillar reveal"><span class="pillar__ic" data-icon="chart"></span><div><h3>Compétences numériques</h3><p>Données, réseaux, programmation, bases de données et bureautique avancée.</p></div></li>
+        <li class="pillar reveal"><span class="pillar__ic" data-icon="users"></span><div><h3>Formateurs expérimentés</h3><p>Des professionnels qui transmettent des méthodes de terrain.</p></div></li>
+        <li class="pillar reveal"><span class="pillar__ic" data-icon="cpu"></span><div><h3>Outils professionnels</h3><p>Power BI, Windows Server, Linux, MySQL, SQL Server, Asterisk et plus.</p></div></li>
+        <li class="pillar reveal"><span class="pillar__ic" data-icon="briefcase"></span><div><h3>Réalités du marché du travail</h3><p>Des exercices et des mini-projets proches des besoins des entreprises.</p></div></li>
+      </ul>
+    </div>
+    <div class="about__media">
+      <figure class="aph aph--a"><img data-parallax="0.04" src="assets/img/g3-t.jpg" alt="Salle de formation de l'Académie des Compétences" loading="lazy" decoding="async" width="640" height="480"></figure>
+      <figure class="aph aph--b"><img data-parallax="-0.04" src="assets/img/g6-t.jpg" alt="Exercice pratique accompagné par le formateur" loading="lazy" decoding="async" width="640" height="480"></figure>
+      <div class="presentation reveal" id="presentation"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FORMATIONS ===================== -->
+<section class="section formations" id="formations" aria-labelledby="formTitle">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="eyebrow eyebrow--dark reveal">Catalogue 2027</p>
+      <h2 id="formTitle" class="split h2">NOS FORMATIONS PROFESSIONNELLES</h2>
+      <p class="sub reveal">Découvrez nos programmes et choisissez la formation qui correspond à vos ambitions.</p>
+    </header>
+    <ol class="timeline" id="timeline" aria-label="Liste des formations">
+      <li class="tl__rail" aria-hidden="true"><span class="tl__fill" id="tlFill"></span></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ===================== POURQUOI ===================== -->
+<section class="section section--dark why" id="pourquoi" aria-labelledby="whyTitle">
+  <div class="wrap">
+    <header class="sec-head sec-head--light">
+      <p class="eyebrow reveal">Nos atouts</p>
+      <h2 id="whyTitle" class="split h2">Pourquoi choisir l'Académie ?</h2>
+    </header>
+    <ul class="why__grid">
+      <li class="why__c reveal"><span class="why__ic" data-icon="monitor"></span><h3>Formations pratiques et professionnelles</h3><p>Vous manipulez les outils dès les premières séances.</p></li>
+      <li class="why__c reveal"><span class="why__ic" data-icon="users"></span><h3>Formateurs expérimentés</h3><p>Des professionnels qui partagent leur expérience du terrain.</p></li>
+      <li class="why__c reveal"><span class="why__ic" data-icon="compass"></span><h3>Accompagnement pédagogique</h3><p>Un suivi pour avancer à votre rythme jusqu'à la maîtrise.</p></li>
+      <li class="why__c reveal"><span class="why__ic" data-icon="cpu"></span><h3>Matériel professionnel</h3><p>Des équipements et logiciels utilisés en entreprise.</p></li>
+      <li class="why__c reveal"><span class="why__ic" data-icon="briefcase"></span><h3>Mises en situation réelles</h3><p>Exercices et mini-projets proches du quotidien professionnel.</p></li>
+      <li class="why__c reveal"><span class="why__ic" data-icon="award"></span><h3>Attestation de fin de formation</h3><p>Une reconnaissance de votre parcours à la fin du programme.</p></li>
+      <li class="why__c reveal"><span class="why__ic" data-icon="building"></span><h3>Environnement adapté</h3><p>Une salle pensée pour apprendre dans de bonnes conditions.</p></li>
+      <li class="why__c reveal"><span class="why__ic" data-icon="wifi"></span><h3>Internet gratuit</h3><p>Connexion Internet offerte pour les formations concernées.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== GALERIE ===================== -->
+<section class="section gallery" id="galerie" aria-labelledby="galTitle">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="eyebrow eyebrow--dark reveal">Nos réalisations</p>
+      <h2 id="galTitle" class="split h2">NOS FORMATIONS EN IMAGES</h2>
+      <p class="sub reveal">Revivez l'ambiance de nos précédentes sessions : des salles studieuses, des exercices concrets, des apprenants accompagnés.</p>
+    </header>
+    <div class="vids" id="vids"></div>
+    <div class="photos" id="photos"></div>
+  </div>
+</section>
+
+<!-- ===================== INSCRIPTION ===================== -->
+<section class="section section--dark reg" id="inscription" aria-labelledby="regTitle">
+  <div class="wrap">
+    <header class="sec-head sec-head--light">
+      <p class="eyebrow reveal">Rentrée du <span data-cfg="launch.shortLabel"></span></p>
+      <h2 id="regTitle" class="split h2">INSCRIVEZ-VOUS ET RÉSERVEZ VOTRE PLACE</h2>
+      <p class="sub reveal">Quatre étapes simples. Votre réservation est confirmée après vérification de votre dossier.</p>
+    </header>
+
+    <ol class="steps">
+      <li class="step reveal">
+        <span class="step__n" aria-hidden="true">1</span>
+        <h3>Choisissez une formation</h3>
+        <label class="lbl" for="regFormation">Formation souhaitée</label>
+        <select id="regFormation" class="select"></select>
+        <div class="feebox" id="feeBox" aria-live="polite"></div>
+      </li>
+      <li class="step reveal">
+        <span class="step__n" aria-hidden="true">2</span>
+        <h3>Remplissez le formulaire</h3>
+        <p>Préparez ces informations : nom, postnom, prénom, sexe, âge, téléphone, e-mail, adresse de résidence, formation choisie, mode de participation et informations complémentaires.</p>
+        <div class="step__btns">
+          <button type="button" class="btn btn--gold" id="regGo">S'inscrire maintenant <svg class="ic" data-icon="external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"></svg></button>
+          <button type="button" class="btn btn--ghost" id="regEmbed" hidden>Afficher le formulaire ici</button>
+        </div>
+        <div class="notice" id="regNotice" role="status" hidden></div>
+      </li>
+      <li class="step reveal">
+        <span class="step__n" aria-hidden="true">3</span>
+        <h3>Payez et joignez votre reçu</h3>
+        <p>Réglez les frais d'inscription indiqués à l'étape 1, puis téléversez une photo ou un scan du reçu (<span data-cfg="registration.acceptedReceipts"></span>) dans le formulaire. Il est automatiquement associé à votre inscription.</p>
+        <p class="warn"><svg class="ic" data-icon="info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"></svg><span>L'envoi du reçu ne valide pas automatiquement le paiement : il est confirmé après vérification par l'administration.</span></p>
+      </li>
+      <li class="step reveal">
+        <span class="step__n" aria-hidden="true">4</span>
+        <h3>Confirmation</h3>
+        <blockquote class="thanks">Merci pour votre confiance ! Votre demande d'inscription a bien été transmise à l'Académie des Compétences. Votre réservation sera confirmée après vérification de votre dossier et de votre preuve de paiement.</blockquote>
+        <p>Une question ? Notre équipe vous répond sur WhatsApp.</p>
+        <a class="btn btn--emerald" id="regWa" href="#" target="_blank" rel="noopener"><svg class="ic" data-icon="chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"></svg> Besoin d'aide sur WhatsApp</a>
+      </li>
+    </ol>
+
+    <div class="embed" id="embedBox" hidden></div>
+  </div>
+</section>
+
+<!-- ===================== CONTACT ===================== -->
+<section class="section contact" id="contact" aria-labelledby="ctTitle">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="eyebrow eyebrow--dark reveal">Contact et localisation</p>
+      <h2 id="ctTitle" class="split h2">Venez nous rencontrer</h2>
+    </header>
+    <div class="contact__grid">
+      <div class="contact__info">
+        <div class="cinfo reveal">
+          <span class="cinfo__ic" data-icon="phone"></span>
+          <div>
+            <h3>Téléphone / WhatsApp</h3>
+            <p class="cinfo__v" data-cfg="contact.phone"></p>
+            <div class="cinfo__btns">
+              <a class="btn btn--navy btn--sm" id="ctCall" href="#">Appeler</a>
+              <a class="btn btn--emerald btn--sm" id="ctWa" href="#" target="_blank" rel="noopener">WhatsApp</a>
+              <button type="button" class="btn btn--outline btn--sm" id="ctCopy">Copier le numéro</button>
+            </div>
+          </div>
+        </div>
+        <div class="cinfo reveal">
+          <span class="cinfo__ic" data-icon="pin"></span>
+          <div>
+            <h3>Adresse</h3>
+            <p class="cinfo__v" data-cfg="contact.address"></p>
+            <div class="cinfo__btns"><a class="btn btn--outline btn--sm" id="ctMaps" href="#" target="_blank" rel="noopener">Ouvrir dans Google Maps</a></div>
+          </div>
+        </div>
+        <form class="cform reveal" id="cform" novalidate>
+          <h3>Une question ? Écrivez-nous <small>(facultatif)</small></h3>
+          <div class="field"><label for="cfName">Votre nom</label><input id="cfName" name="name" type="text" autocomplete="name" maxlength="80" required><p class="err" id="cfNameE" role="alert"></p></div>
+          <div class="field"><label for="cfContact">Téléphone ou e-mail <small>(facultatif)</small></label><input id="cfContact" name="contact" type="text" autocomplete="tel" maxlength="80"><p class="err" id="cfContactE" role="alert"></p></div>
+          <div class="field"><label for="cfMsg">Votre message</label><textarea id="cfMsg" name="message" rows="4" maxlength="800" required></textarea><p class="err" id="cfMsgE" role="alert"></p></div>
+          <div class="hp" aria-hidden="true"><label for="cfWeb">Ne pas remplir</label><input id="cfWeb" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+          <button type="submit" class="btn btn--navy">Envoyer via WhatsApp</button>
+          <p class="fine">Votre message est préparé dans WhatsApp : appuyez sur « Envoyer » pour le transmettre à l'Académie.</p>
+          <p class="ok" id="cfOk" role="status"></p>
+        </form>
+      </div>
+      <div class="contact__map reveal" id="mapBox"></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===================== PIED DE PAGE ===================== -->
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr__grid">
+      <div class="ftr__brand">
+        <img src="assets/img/logo-a.png" alt="Logo de l'Académie des Compétences" width="600" height="521" loading="lazy">
+        <p>Centre de formation professionnelle à Kinshasa. Formations pratiques en données, réseaux, programmation, bases de données, sécurité électronique, téléphonie et bureautique.</p>
+      </div>
+      <nav aria-label="Navigation du pied de page">
+        <h3>Navigation</h3>
+        <ul>
+          <li><a href="#accueil">Accueil</a></li>
+          <li><a href="#apropos">L'Académie</a></li>
+          <li><a href="#formations">Formations</a></li>
+          <li><a href="#pourquoi">Atouts</a></li>
+          <li><a href="#galerie">Galerie</a></li>
+          <li><a href="#inscription">Inscription</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Accès aux formations">
+        <h3>Formations</h3>
+        <ul id="ftrFormations"></ul>
+      </nav>
+      <div>
+        <h3>Coordonnées</h3>
+        <address>
+          <p data-cfg="contact.address"></p>
+          <p><span data-cfg="contact.phone"></span></p>
+          <p><a id="ftrWa" href="#" target="_blank" rel="noopener">WhatsApp : écrire à l'Académie</a></p>
+        </address>
+      </div>
+    </div>
+    <div class="ftr__bar">
+      <p>© <span id="year">2027</span> Académie des Compétences. Tous droits réservés.</p>
+      <p class="ftr__legal"><button type="button" class="linkbtn" data-legal="mentions">Mentions légales</button><button type="button" class="linkbtn" data-legal="privacy">Politique de confidentialité</button></p>
+    </div>
+    <p class="ftr__end">Académie des Compétences — Apprendre, pratiquer, réussir.</p>
+  </div>
+</footer>
+
+<a class="fab" id="fab" href="#" target="_blank" rel="noopener" aria-label="Écrire à l'Académie sur WhatsApp">
+  <svg class="ic" data-icon="chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"></svg>
+  <span>WhatsApp</span>
+</a>
+
+<!-- ===================== FENÊTRES ===================== -->
+<div class="modal" id="modal" hidden>
+  <div class="modal__backdrop" data-close></div>
+  <div class="modal__panel" id="modalPanel" role="dialog" aria-modal="true" aria-labelledby="modalTitle" tabindex="-1"></div>
+</div>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Galerie photo">
+  <button type="button" class="lb__x" id="lbClose" aria-label="Fermer la photo"><svg class="ic" data-icon="close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"></svg></button>
+  <button type="button" class="lb__nav lb__nav--p" id="lbPrev" aria-label="Photo précédente"><svg class="ic" data-icon="chevL" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"></svg></button>
+  <figure class="lb__fig" id="lbFig"><img id="lbImg" alt="" decoding="async"><figcaption id="lbCap"></figcaption></figure>
+  <button type="button" class="lb__nav lb__nav--n" id="lbNext" aria-label="Photo suivante"><svg class="ic" data-icon="chevR" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"></svg></button>
+</div>
+
+<script>
+/* ==========================================================================
+   ACADÉMIE DES COMPÉTENCES : FICHIER DE CONFIGURATION
+   --------------------------------------------------------------------------
+   Tout ce qui change régulièrement se modifie ICI, sans toucher au reste du site :
+   formations, tarifs, dates, durées, programmes, photos, vidéos, liens.
+   Après modification : enregistrez le fichier et rechargez la page.
+   Les montants sont écrits sous forme de texte, exactement comme ils doivent s'afficher.
+   ========================================================================== */
+window.ACADEMIE_CONFIG = {
+
+  nom: "Académie des Compétences",
+
+  /* ---------- Images de marque ---------- */
+  logo: "assets/img/logo-a.png",   // logo officiel (fond noir, utilisé sur les zones sombres)
+  seal: "assets/img/seal.png",   // cachet de l'enveloppe et icône du site
+
+  /* ---------- Textes d'accueil ---------- */
+  slogan: "Apprenez aujourd'hui, développez vos compétences et construisez votre avenir professionnel.",
+  message: "De la connaissance à la compétence, de la compétence à l'excellence.",
+
+  /* ---------- Prochaine rentrée / compte à rebours ----------
+     iso : date et heure exactes, avec le fuseau horaire (Kinshasa = +01:00). */
+  launch: {
+    iso: "2027-02-01T10:00:00+01:00",
+    label: "1er février 2027 à 10h00 (heure de Kinshasa)",
+    shortLabel: "1er février 2027",
+    thanks: "Merci à tous les participants ! La rentrée a commencé. Bienvenue à l'Académie des Compétences."
+  },
+
+  /* ---------- Contact ---------- */
+  contact: {
+    phone: "+243 810 412 265",
+    phoneRaw: "+243810412265",
+    whatsapp: "https://wa.me/243810412265",
+    address: "C/LIMETE, 2ème Rue, Avenue Éléphant, Kinshasa.",
+    /* Google Maps : Google Maps > Partager > Intégrer une carte > copiez l'adresse "src" de l'iframe.
+       Laissez vide tant que ce n'est pas fait : un bouton « Ouvrir dans Google Maps » s'affiche à la place. */
+    mapEmbedUrl: "",
+    /* Lien Google Maps de l'Académie (bouton « Ouvrir dans Google Maps ») */
+    mapsLink: "https://maps.app.goo.gl/H166ATtfjZ68S75n6"
+  },
+
+  /* ---------- Inscription en ligne (Google Forms) ----------
+     googleFormUrl      : lien de votre formulaire (ex. https://docs.google.com/forms/d/e/XXXX/viewform)
+     googleFormEmbedUrl : même lien terminé par ?embedded=true, pour afficher le formulaire dans le site.
+                          Laissez vide pour n'avoir que le bouton qui ouvre le formulaire.
+     formationEntryId   : (facultatif) identifiant du champ « Formation choisie » du formulaire,
+                          de la forme "entry.123456789", pour pré-remplir la formation choisie.
+     Tant que googleFormUrl est vide, le site propose l'inscription par WhatsApp. */
+  registration: {
+    googleFormUrl: "https://docs.google.com/forms/d/e/1FAIpQLSdmn16rS644SUY2RKgShdYHnFX6g1FtIyStXY0ywjwbSKBGew/viewform",
+    googleFormEmbedUrl: "https://docs.google.com/forms/d/e/1FAIpQLSdmn16rS644SUY2RKgShdYHnFX6g1FtIyStXY0ywjwbSKBGew/viewform?embedded=true",
+    formationEntryId: "",
+    acceptedReceipts: "JPG, JPEG, PNG ou PDF"
+  },
+
+  /* ---------- À propos : présentation officielle (facultatif) ----------
+     Mettez le chemin d'une vidéo (ex. "assets/video/presentation.mp4") ou d'un PDF. */
+  presentation: { url: "", type: "" }, // type : "video" ou "pdf"
+
+  /* ---------- Vidéos ----------
+     La première est la vidéo principale. Ajoutez d'autres blocs { src, poster, title } à la suite.
+     poster = la miniature affichée avant la lecture. */
+  videos: [
+    {
+      src: "assets/video/session.mp4",
+      poster: "assets/img/video-poster.jpg",
+      title: "Retour en images sur une session de formation"
+    }
+  ],
+
+  /* ---------- Photos de la galerie ----------
+     Chaque photo : src (grand format), thumb (miniature légère), alt (description).
+     Pour remplacer une photo, remplacez le fichier dans assets/img ou changez le chemin.
+     Pour en ajouter : copiez une ligne et changez les chemins. */
+  photos: [
+    { src: "assets/img/g3.jpg", thumb: "assets/img/g3-t.jpg", alt: "Salle de formation : le formateur guide les apprenants pendant une séance sur Excel" },
+    { src: "assets/img/g2.jpg", thumb: "assets/img/g2-t.jpg", alt: "Power Query : choix d'une source de données projeté sur grand écran" },
+    { src: "assets/img/g4.jpg", thumb: "assets/img/g4-t.jpg", alt: "Apprenantes suivant le cours sur ordinateur" },
+    { src: "assets/img/g5.jpg", thumb: "assets/img/g5-t.jpg", alt: "Le formateur au tableau devant les apprenants" },
+    { src: "assets/img/g6.jpg", thumb: "assets/img/g6-t.jpg", alt: "Exercice pratique accompagné par le formateur" },
+    { src: "assets/img/g1.jpg", thumb: "assets/img/g1-t.jpg", alt: "Séance Power BI : analyse de données sur grand écran" },
+    { src: "assets/img/g8.jpg", thumb: "assets/img/g8-t.jpg", alt: "Le formateur accompagne un apprenant pendant l'exercice" }
+  ],
+
+  /* ---------- Les 10 formations ----------
+     registrationFee : laissez "" quand les frais d'inscription ne sont pas indiqués (rien ne s'affiche).
+     poster          : chemin d'une affiche (ex. "assets/posters/f1.jpg"). Vide = affiche générée aux couleurs de l'Académie.
+     theme           : blue | navy | emerald | gold | terra
+     icon            : chart | server | code | desktop | database | camera | phone | terminal | table */
+  formations: [
+    {
+      id: "data",
+      title: "Masterclass Data Analyst & Data Scientist",
+      short: "Maîtrisez la collecte, l'analyse et la visualisation des données, du tableau de bord Power BI jusqu'au Machine Learning avec Python.",
+      registrationFee: "15 000 Fc",
+      participationFee: "60 USD",
+      duration: "4 semaines",
+      start: "1er février 2027",
+      certified: true,
+      theme: "blue", icon: "chart", poster: "",
+      modules: [
+        "Microsoft Power BI",
+        "Excel avancé",
+        "Power Query et Power Pivot",
+        "Langage SQL",
+        "DAX",
+        "Python pour l'intelligence artificielle et le Machine Learning",
+        "KoBoToolbox et KoBoCollect"
+      ],
+      particularites: ["Électricité 5/5", "Connexion Internet gratuite"]
+    },
+    {
+      id: "windows-server",
+      title: "Administration réseau sous Windows Server",
+      short: "Installez, configurez et sécurisez un réseau d'entreprise sous Windows Server : Active Directory, GPO, DNS, DHCP et IIS.",
+      registrationFee: "15 000 Fc",
+      participationFee: "65 USD",
+      duration: "4 semaines",
+      theme: "navy", icon: "server", poster: "",
+      modules: [
+        "Installation et configuration de Windows Server",
+        "Configuration du réseau : IP, DNS et DHCP",
+        "Gestion des utilisateurs et des groupes",
+        "Partage de fichiers et de ressources",
+        "Sécurité du réseau : pare-feu, accès distant et GPO",
+        "Administration des services : Active Directory et IIS",
+        "Supervision et dépannage du réseau"
+      ],
+      particularites: []
+    },
+    {
+      id: "java-ee",
+      title: "Programmation Web Java EE",
+      short: "Développez des applications Web dynamiques en Java EE avec JSP, Servlet et GlassFish, jusqu'à un mini-projet.",
+      registrationFee: "",
+      participationFee: "50 USD",
+      duration: "4 semaines",
+      theme: "terra", icon: "code", poster: "",
+      modules: [
+        "JSP : création de pages Web dynamiques",
+        "Servlet : gestion des requêtes et réponses côté serveur",
+        "GlassFish : déploiement et administration des applications Java EE",
+        "Environnement de développement NetBeans et Eclipse",
+        "Structure d'une application Java EE",
+        "Création et gestion des JSP",
+        "Développement des servlets",
+        "Configuration et déploiement sur GlassFish",
+        "Bonnes pratiques et mini-projet"
+      ],
+      particularites: []
+    },
+    {
+      id: "javafx",
+      title: "Programmation Desktop avec JavaFX et Scene Builder",
+      short: "Concevez des applications de bureau modernes avec Java, JavaFX et Scene Builder.",
+      registrationFee: "",
+      participationFee: "50 USD",
+      duration: "4 semaines",
+      theme: "gold", icon: "desktop", poster: "",
+      modules: [
+        "Développement d'applications de bureau avec Java",
+        "Création d'interfaces modernes avec JavaFX",
+        "Conception d'interfaces avec Scene Builder",
+        "Gestion des événements et de la logique métier",
+        "Compilation et exécution des applications"
+      ],
+      particularites: []
+    },
+    {
+      id: "mysql",
+      title: "Administration de base de données sous MySQL",
+      short: "Installez, sécurisez, sauvegardez et optimisez des bases de données MySQL.",
+      registrationFee: "15 000 Fc",
+      participationFee: "50 USD",
+      duration: "4 semaines",
+      theme: "emerald", icon: "database", poster: "",
+      modules: [
+        "Installation et configuration de MySQL",
+        "Gestion des utilisateurs et des privilèges",
+        "Manipulation des données et requêtes SQL",
+        "Sauvegarde et restauration des bases de données",
+        "Sécurisation des bases de données",
+        "Optimisation des performances",
+        "Administration et maintenance"
+      ],
+      particularites: []
+    },
+    {
+      id: "telesurveillance",
+      title: "Installation et configuration des systèmes de télésurveillance",
+      short: "Installez et configurez des caméras IP, analogiques et PTZ, avec visionnage à distance sur téléphone et ordinateur.",
+      registrationFee: "15 000 Fc",
+      participationFee: "50 USD",
+      duration: "4 semaines",
+      theme: "navy", icon: "camera", poster: "",
+      modules: [
+        "Types de caméras : IP, analogiques, PTZ, etc.",
+        "Choix du matériel : caméras, NVR/DVR et accessoires",
+        "Installation des caméras : pose et câblage",
+        "Configuration des équipements",
+        "Visionnage sur téléphone et ordinateur",
+        "Sécurité et bonnes pratiques",
+        "Configuration de l'accès à distance",
+        "Lecture et gestion des enregistrements"
+      ],
+      particularites: []
+    },
+    {
+      id: "voip",
+      title: "Installation et configuration de la téléphonie VoIP",
+      short: "Déployez un système de téléphonie VoIP avec Asterisk : extensions, trunks, routes d'appels et sécurité.",
+      registrationFee: "15 000 Fc",
+      participationFee: "50 USD",
+      duration: "4 semaines",
+      theme: "blue", icon: "phone", poster: "",
+      modules: [
+        "Introduction à la téléphonie VoIP",
+        "Installation et configuration d'Asterisk",
+        "Gestion des extensions et des utilisateurs",
+        "Configuration des trunks et des routes d'appels",
+        "Sécurisation et maintenance du système VoIP",
+        "Mise en pratique et mini-projet"
+      ],
+      particularites: []
+    },
+    {
+      id: "linux",
+      title: "Administration réseau sous Linux",
+      short: "Administrez un réseau et des serveurs Linux (CentOS, Ubuntu, Debian) : Apache, Nginx, SSH, FTP et sécurité.",
+      registrationFee: "15 000 Fc",
+      participationFee: "65 USD",
+      duration: "4 semaines",
+      theme: "navy", icon: "terminal", poster: "",
+      modules: [
+        "Installation et configuration de Linux : CentOS, Ubuntu, Debian, etc.",
+        "Configuration réseau : IP, sous-réseaux, routage, DNS et DHCP",
+        "Sécurisation du réseau",
+        "Administration des serveurs : Apache, Nginx, SSH et FTP",
+        "Gestion des utilisateurs et des permissions",
+        "Supervision et dépannage réseau",
+        "Application des bonnes pratiques de sécurité"
+      ],
+      particularites: []
+    },
+    {
+      id: "excel-entreprises",
+      title: "Excel des entreprises",
+      short: "Utilisez Excel au quotidien en entreprise : fonctions clés, tableaux de bord, stocks, facturation, présences et paie.",
+      registrationFee: "15 000 Fc",
+      participationFee: "35 USD",
+      duration: "4 semaines",
+      theme: "emerald", icon: "table", poster: "",
+      modules: [
+        "Initiation à Excel",
+        "Les fonctions clés d'Excel",
+        "Préparation et traitement des données",
+        "Filtres, consolidation et graphiques",
+        "Tableaux de données",
+        "Création de maquettes de tableaux de bord",
+        "Gestion des entrées et sorties",
+        "Gestion des présences et du personnel",
+        "Gestion des stocks et facturation",
+        "Gestion de la paie et calcul des salaires"
+      ],
+      particularites: []
+    },
+    {
+      id: "sql-server",
+      title: "Administration de base de données sous SQL Server",
+      short: "Administrez SQL Server : T-SQL, sauvegardes, droits d'accès, performances et surveillance.",
+      registrationFee: "15 000 Fc",
+      participationFee: "50 USD",
+      duration: "4 semaines",
+      theme: "gold", icon: "database", poster: "",
+      modules: [
+        "Installation et configuration de SQL Server",
+        "Gestion des bases de données : création, modification et suppression",
+        "Requêtes T-SQL : CRUD, jointures, vues et procédures stockées",
+        "Sauvegarde et restauration",
+        "Gestion des utilisateurs et des droits d'accès",
+        "Optimisation des performances et maintenance",
+        "Administration et surveillance du système"
+      ],
+      particularites: []
+    }
+  ],
+
+  /* ---------- Textes légaux (à faire valider et compléter par l'Académie) ---------- */
+  legal: {
+    mentions: `
+      <h3>Éditeur du site</h3>
+      <p>Académie des Compétences<br>C/LIMETE, 2ème Rue, Avenue Éléphant, Kinshasa.<br>Téléphone / WhatsApp : +243 810 412 265</p>
+      <h3>Responsable de la publication</h3>
+      <p><span class="todo">[À compléter : nom du responsable]</span></p>
+      <h3>Hébergement</h3>
+      <p><span class="todo">[À compléter : nom et adresse de l'hébergeur]</span></p>
+      <h3>Propriété intellectuelle</h3>
+      <p>Le logo, les textes, les photos et les vidéos présentés sur ce site appartiennent à l'Académie des Compétences. Toute reproduction sans autorisation est interdite.</p>`,
+    privacy: `
+      <h3>Données collectées</h3>
+      <p>Lors d'une inscription, le formulaire recueille : nom, postnom, prénom, sexe, âge, numéro de téléphone, adresse e-mail, adresse de résidence, formation choisie et preuve de paiement.</p>
+      <h3>Utilisation</h3>
+      <p>Ces informations servent uniquement à traiter votre inscription, vérifier votre paiement, confirmer votre réservation et vous contacter au sujet de votre formation.</p>
+      <h3>Conservation et partage</h3>
+      <p>Vos données ne sont ni vendues ni cédées à des tiers. Elles sont accessibles uniquement à l'administration de l'Académie.</p>
+      <h3>Vos droits</h3>
+      <p>Vous pouvez demander l'accès, la correction ou la suppression de vos données en nous contactant par WhatsApp au +243 810 412 265.</p>
+      <p><span class="todo">[À compléter : durée de conservation et coordonnées du responsable des données]</span></p>`
+  }
+};
+
+</script>
+<script>
+/* ==========================================================================
+   Académie des Compétences : comportement du site
+   Les contenus (formations, tarifs, liens, médias) viennent de assets/config.js
+   ========================================================================== */
+(function () {
+  'use strict';
+
+  var C = window.ACADEMIE_CONFIG;
+  if (!C) { console.error('assets/config.js est introuvable ou invalide.'); return; }
+
+  var doc = document, root = doc.documentElement;
+  var $ = function (s, r) { return (r || doc).querySelector(s); };
+  var $$ = function (s, r) { return Array.prototype.slice.call((r || doc).querySelectorAll(s)); };
+  var mqReduce = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : { matches: false };
+  var reduce = function () { return mqReduce.matches; };
+  var clamp = function (v, a, b) { return Math.max(a, Math.min(b, v)); };
+  var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+  var get = function (obj, path) { return path.split('.').reduce(function (o, k) { return o == null ? o : o[k]; }, obj); };
+
+  /* ---------- Icônes ---------- */
+  var ICONS = {
+    check: '<path d="M5 12.5l4.5 4.5L19 7.5"/>',
+    arrow: '<path d="M5 12h14M13 6l6 6-6 6"/>',
+    clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+    phone: '<path d="M5 3h4l2 5-2.5 1.5a11 11 0 006 6L16 13l5 2v4a2 2 0 01-2 2A16 16 0 013 5a2 2 0 012-2z"/>',
+    chat: '<path d="M4 20l1.4-4.2A8.5 8.5 0 1112 20.5a8.4 8.4 0 01-3.7-.9z"/><path d="M9 9.5c.3 2.4 2.6 4.7 5.5 5.5l1.3-1.3-2-1-1 .8c-.9-.4-1.7-1.2-2.1-2.1l.8-1-1-2z"/>',
+    pin: '<path d="M12 21s7-6.2 7-11.5A7 7 0 005 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>',
+    close: '<path d="M6 6l12 12M18 6L6 18"/>',
+    play: '<path d="M8 5.5v13l11-6.5z" fill="currentColor"/>',
+    chevL: '<path d="M15 5l-7 7 7 7"/>',
+    chevR: '<path d="M9 5l7 7-7 7"/>',
+    external: '<path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 01-1 1H5a1 1 0 01-1-1V7a1 1 0 011-1h5"/>',
+    info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/>',
+    zoom: '<circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M11 8.5v5M8.5 11h5"/>',
+    award: '<circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 22l5-3 5 3-1.5-8"/>',
+    star: '<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/>',
+    monitor: '<rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>',
+    users: '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><circle cx="17.5" cy="9" r="2.5"/><path d="M17.5 14.5c2.6 0 4 1.7 4 4.5"/>',
+    compass: '<circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/>',
+    cpu: '<rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/>',
+    briefcase: '<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 012-2h4a2 2 0 012 2v2M3 13h18"/>',
+    building: '<path d="M3 21h18M5 21V8l7-5 7 5v13M10 21v-6h4v6"/>',
+    wifi: '<path d="M2 9a15 15 0 0120 0M5 12.5a10.5 10.5 0 0114 0M8.5 16a5.5 5.5 0 017 0"/><circle cx="12" cy="19.5" r="1"/>',
+    chart: '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
+    server: '<rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 6.5h.01M7 17.5h.01"/>',
+    code: '<path d="M8 8l-5 4 5 4M16 8l5 4-5 4M14 4l-4 16"/>',
+    desktop: '<rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4M6 8h5M6 11h8"/>',
+    database: '<ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/>',
+    camera: '<path d="M3 8h4l2-3h6l2 3h4v11H3z"/><circle cx="12" cy="13" r="3.5"/>',
+    terminal: '<rect x="2" y="4" width="20" height="16" rx="2"/><path d="M6 10l3 2-3 2M12 15h5"/>',
+    table: '<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/>'
+  };
+  function icon(name, cls) {
+    return '<svg class="ic' + (cls ? ' ' + cls : '') + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + (ICONS[name] || '') + '</svg>';
+  }
+
+  /* ---------- Verrouillage du défilement ---------- */
+  var lockCount = 0;
+  function lockScroll() { lockCount++; root.classList.add('modal-open'); }
+  function unlockScroll() { lockCount = Math.max(0, lockCount - 1); if (!lockCount) root.classList.remove('modal-open'); }
+
+  /* ---------- Textes issus de la configuration ---------- */
+  $$('[data-cfg]').forEach(function (el) { var v = get(C, el.getAttribute('data-cfg')); if (v != null) el.textContent = v; });
+  $$('[data-icon]').forEach(function (el) {
+    var n = el.getAttribute('data-icon');
+    if (el.tagName.toLowerCase() === 'svg') { el.innerHTML = ICONS[n] || ''; }
+    else { el.innerHTML = icon(n); }
+  });
+  var ct = C.contact || {};
+  var waBase = ct.whatsapp || '';
+  function waLink(text) { return waBase + (text ? (waBase.indexOf('?') > -1 ? '&' : '?') + 'text=' + encodeURIComponent(text) : ''); }
+  ['#fab', '#ftrWa', '#ctWa'].forEach(function (s) { var a = $(s); if (a) a.href = waLink('Bonjour, je souhaite des informations sur les formations de l\'Académie des Compétences.'); });
+  var call = $('#ctCall'); if (call) call.href = 'tel:' + (ct.phoneRaw || '');
+  var maps = $('#ctMaps'); var mapsHref = ct.mapsLink || ('https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(ct.address || ''));
+  if (maps) maps.href = mapsHref;
+  $('#year').textContent = new Date().getFullYear();
+
+  var formations = C.formations || [];
+  var allSameDuration = formations.length && formations.every(function (f) { return f.duration === formations[0].duration; });
+  var facts = $('#heroFacts');
+  if (facts) {
+    facts.innerHTML =
+      '<li>' + icon('award') + formations.length + ' formations professionnelles</li>' +
+      (allSameDuration ? '<li>' + icon('clock') + esc(formations[0].duration) + ' par formation</li>' : '') +
+      '<li>' + icon('pin') + 'Limete, Kinshasa</li>';
+  }
+
+  /* ==========================================================================
+     ENVELOPPE D'OUVERTURE
+     ========================================================================== */
+  var intro = $('#intro'), started = false, timers = [];
+  function later(fn, ms) { timers.push(setTimeout(fn, ms)); }
+
+  var revealed = false;
+  function beginReveal() {            // le site apparaît pendant le fondu de l'enveloppe
+    if (revealed) return; revealed = true;
+    root.classList.add('site-ready');
+    startReveals();
+  }
+  function revealSite() {             // fin : retrait de l'enveloppe, défilement réactivé
+    beginReveal();
+    root.classList.remove('intro-lock');
+    if (intro && intro.parentNode) intro.parentNode.removeChild(intro);
+    updateScrollFx();
+  }
+  function openEnvelope() {
+    if (started || !intro) return;
+    started = true;
+    if (reduce()) {
+      intro.classList.add('is-instant', 'is-opening', 'is-open', 'is-card-out', 'is-card-open');
+      later(function () { intro.classList.add('is-leaving'); beginReveal(); }, 160);
+      later(revealSite, 260);
+      return;
+    }
+    intro.classList.add('is-opening');                      // 1. le cachet s'efface
+    later(function () { intro.classList.add('is-open'); }, 650);        // 2. le rabat s'ouvre
+    later(function () { intro.classList.add('is-card-out'); }, 1500);   // 3. la carte sort
+    later(function () { intro.classList.add('is-card-open'); }, 2600);  // 4. la carte se déploie
+    later(function () { intro.classList.add('is-leaving'); beginReveal(); }, 3550); // 5. fondu vers le site
+    later(revealSite, 4450);                                            // 6. défilement réactivé
+  }
+  if (intro) {
+    $('#introBtn').addEventListener('click', openEnvelope);
+    $('#introSeal').addEventListener('click', openEnvelope);
+    try { $('#introBtn').focus({ preventScroll: true }); } catch (e) {}
+  } else { revealSite(); }
+
+  /* ==========================================================================
+     COMPTE À REBOURS (calculé sur la date absolue : fiable après actualisation)
+     ========================================================================== */
+  var target = new Date((C.launch && C.launch.iso) || '2027-02-01T10:00:00+01:00').getTime();
+  var cdEls = {}; $$('.cd__n').forEach(function (n) { cdEls[n.getAttribute('data-u')] = n; });
+  var lastVals = {}, lastSr = -1;
+  function pad(n) { return n < 10 ? '0' + n : String(n); }
+  function setNum(k, v) {
+    var t = k === 'd' && v > 99 ? String(v) : pad(v);
+    if (lastVals[k] !== t) {
+      cdEls[k].textContent = t;
+      if (k !== 'd' && lastVals[k] != null && !reduce()) { cdEls[k].classList.remove('tick'); void cdEls[k].offsetWidth; cdEls[k].classList.add('tick'); }
+      lastVals[k] = t;
+    }
+  }
+  var cdTimer;
+  function tickCountdown() {
+    var diff = target - Date.now();
+    if (isNaN(target)) { return; }
+    if (diff <= 0) {
+      $('#cd').hidden = true;
+      var th = $('#cdThanks'); th.textContent = (C.launch && C.launch.thanks) || 'Merci et bienvenue aux participants !'; th.hidden = false;
+      var k = $('.cdcard__k'); if (k) k.textContent = 'La rentrée a commencé';
+      clearInterval(cdTimer); return;
+    }
+    var s = Math.floor(diff / 1000);
+    setNum('d', Math.floor(s / 86400)); setNum('h', Math.floor(s % 86400 / 3600)); setNum('m', Math.floor(s % 3600 / 60)); setNum('s', s % 60);
+    var minute = Math.floor(s / 60);
+    if (minute !== lastSr) { lastSr = minute; $('#cdSr').textContent = 'Il reste ' + Math.floor(s / 86400) + ' jours, ' + Math.floor(s % 86400 / 3600) + ' heures et ' + Math.floor(s % 3600 / 60) + ' minutes avant la rentrée.'; }
+  }
+  tickCountdown(); cdTimer = setInterval(tickCountdown, 1000);
+  doc.addEventListener('visibilitychange', function () { if (!doc.hidden) tickCountdown(); });
+
+  /* ==========================================================================
+     NAVIGATION
+     ========================================================================== */
+  var hdr = $('#top'), burger = $('#burger'), nav = $('#nav');
+  function closeMenu() { nav.classList.remove('is-open'); burger.setAttribute('aria-expanded', 'false'); burger.setAttribute('aria-label', 'Ouvrir le menu'); }
+  burger.addEventListener('click', function () {
+    var open = !nav.classList.contains('is-open');
+    nav.classList.toggle('is-open', open);
+    burger.setAttribute('aria-expanded', String(open));
+    burger.setAttribute('aria-label', open ? 'Fermer le menu' : 'Ouvrir le menu');
+  });
+  $$('a', nav).forEach(function (a) { a.addEventListener('click', closeMenu); });
+  doc.addEventListener('click', function (e) { if (nav.classList.contains('is-open') && !nav.contains(e.target) && !burger.contains(e.target)) closeMenu(); });
+
+  /* ==========================================================================
+     FORMATIONS : frise + cartes
+     ========================================================================== */
+  var timeline = $('#timeline');
+  function priceFact(label, val, main) { return '<div class="fact' + (main ? ' fact--main' : '') + '"><dt>' + label + '</dt><dd>' + esc(val) + '</dd></div>'; }
+  function renderFormations() {
+    var html = '';
+    formations.forEach(function (f, i) {
+      var no = i + 1 < 10 ? '0' + (i + 1) : String(i + 1);
+      var chips = (f.modules || []).slice(0, 4).map(function (m) { return '<li class="chip">' + esc(shortModule(m)) + '</li>'; }).join('');
+      var more = (f.modules || []).length - 4;
+      if (more > 0) chips += '<li class="chip chip--more">+' + more + (more > 1 ? ' modules' : ' module') + '</li>';
+      var badges = '';
+      if (f.certified) badges += '<li class="badge badge--blue">' + icon('award') + 'Formation certifiée</li>';
+      (f.particularites || []).forEach(function (p) { badges += '<li class="badge">' + icon('check') + esc(p) + '</li>'; });
+      var poster = f.poster
+        ? '<img class="poster__img" src="' + esc(f.poster) + '" alt="Affiche de la formation : ' + esc(f.title) + '" loading="lazy" decoding="async">'
+        : icon(f.icon || 'star', 'poster__bg') +
+          '<div class="poster__top"><span class="poster__no">' + no + '</span><span class="poster__tag">Formation</span></div>' +
+          '<div class="poster__bot"><span class="poster__dur">' + esc(f.duration || '') + '</span></div>';
+      html +=
+        '<li class="tl__item reveal" data-i="' + i + '"><span class="tl__node" aria-hidden="true">' + no + '</span>' +
+        '<article class="fcard" aria-labelledby="ft-' + esc(f.id) + '">' +
+        '<div class="poster t-' + esc(f.theme || 'blue') + '">' + poster + '</div>' +
+        '<div class="fcard__body">' +
+        '<h3 class="fcard__title" id="ft-' + esc(f.id) + '">' + esc(f.title) + '</h3>' +
+        (badges ? '<ul class="badges">' + badges + '</ul>' : '') +
+        '<p class="fcard__desc">' + esc(f.short || '') + '</p>' +
+        '<ul class="chips" aria-label="Principaux modules">' + chips + '</ul>' +
+        '<dl class="facts">' + priceFact('Durée', f.duration || '', false) +
+        (f.registrationFee ? priceFact('Inscription', f.registrationFee, false) : '') +
+        (f.participationFee ? priceFact('Participation', f.participationFee, true) : '') +
+        (f.start ? priceFact('Début', f.start, false) : '') + '</dl>' +
+        '<div class="fcard__btns">' +
+        '<button type="button" class="btn btn--navy btn--sm" data-program="' + esc(f.id) + '">Voir le programme</button>' +
+        '<button type="button" class="btn btn--gold btn--sm" data-reserve="' + esc(f.id) + '">Réserver ma place</button>' +
+        '</div></div></article></li>';
+    });
+    timeline.insertAdjacentHTML('beforeend', html);
+  }
+  function shortModule(m) { return m.length > 44 ? m.replace(/\s*:.*$/, '') : m; }
+  renderFormations();
+
+  /* footer : accès aux formations */
+  $('#ftrFormations').innerHTML = formations.map(function (f) { return '<li><a href="#formations" data-program="' + esc(f.id) + '">' + esc(f.title) + '</a></li>'; }).join('');
+
+  function byId(id) { for (var i = 0; i < formations.length; i++) if (formations[i].id === id) return formations[i]; return null; }
+
+  /* ---------- Fenêtre modale ---------- */
+  var modal = $('#modal'), panel = $('#modalPanel'), lastFocus = null;
+  function openModal(html) {
+    lastFocus = doc.activeElement;
+    panel.innerHTML = html;
+    modal.hidden = false; lockScroll();
+    panel.scrollTop = 0;
+    var x = $('[data-close-btn]', panel); (x || panel).focus({ preventScroll: true });
+  }
+  function closeModal() {
+    if (modal.hidden) return;
+    modal.hidden = true; panel.innerHTML = ''; unlockScroll();
+    if (lastFocus && lastFocus.focus) try { lastFocus.focus({ preventScroll: true }); } catch (e) {}
+  }
+  modal.addEventListener('click', function (e) {
+    if (e.target.closest('[data-close]') || e.target.closest('[data-close-btn]')) closeModal();
+    var r = e.target.closest('[data-reserve]');
+    if (r) { var id = r.getAttribute('data-reserve'); closeModal(); reserve(id); }
+  });
+  function programModal(id) {
+    var f = byId(id); if (!f) return;
+    var rows = '';
+    rows += '<div class="mprice"><small>Durée</small><b>' + esc(f.duration || '') + '</b></div>';
+    if (f.registrationFee) rows += '<div class="mprice"><small>Frais d\'inscription</small><b>' + esc(f.registrationFee) + '</b></div>';
+    if (f.participationFee) rows += '<div class="mprice mprice--main"><small>Frais de participation</small><b>' + esc(f.participationFee) + '</b></div>';
+    if (f.start) rows += '<div class="mprice"><small>Début</small><b>' + esc(f.start) + '</b></div>';
+    var extra = [];
+    if (f.certified) extra.push('Formation certifiée');
+    (f.particularites || []).forEach(function (p) { extra.push(p); });
+    openModal(
+      '<div class="mhead t-' + esc(f.theme || 'blue') + '"><p class="mhead__k">Programme de formation</p><h2 id="modalTitle">' + esc(f.title) + '</h2>' +
+      '<button type="button" class="modal__x" data-close-btn aria-label="Fermer">' + icon('close') + '</button></div>' +
+      '<div class="mbody"><p class="lead">' + esc(f.short || '') + '</p>' +
+      '<div class="mprices">' + rows + '</div>' +
+      (extra.length ? '<div><h3>Particularités</h3><ul class="mlist">' + extra.map(function (p) { return '<li>' + icon('check') + '<span>' + esc(p) + '</span></li>'; }).join('') + '</ul></div>' : '') +
+      '<div><h3>Programme complet</h3><ul class="mlist">' + (f.modules || []).map(function (m) { return '<li>' + icon('check') + '<span>' + esc(m) + '</span></li>'; }).join('') + '</ul></div></div>' +
+      '<div class="mfoot"><button type="button" class="btn btn--gold" data-reserve="' + esc(f.id) + '">Réserver ma place</button><button type="button" class="btn btn--outline" data-close-btn>Fermer</button></div>'
+    );
+  }
+  function legalModal(kind) {
+    var L = C.legal || {};
+    var title = kind === 'privacy' ? 'Politique de confidentialité' : 'Mentions légales';
+    openModal(
+      '<h2 class="mtitle" id="modalTitle">' + title + '</h2>' +
+      '<button type="button" class="modal__x modal__x--dark" data-close-btn aria-label="Fermer">' + icon('close') + '</button>' +
+      '<div class="mbody legal">' + (L[kind] || '') + '</div>' +
+      '<div class="mfoot"><button type="button" class="btn btn--outline" data-close-btn>Fermer</button></div>'
+    );
+  }
+  doc.addEventListener('click', function (e) {
+    var p = e.target.closest('[data-program]');
+    if (p && !modal.contains(p)) { e.preventDefault(); programModal(p.getAttribute('data-program')); return; }
+    var r = e.target.closest('button[data-reserve]');
+    if (r && !modal.contains(r)) { reserve(r.getAttribute('data-reserve')); return; }
+    var l = e.target.closest('[data-legal]');
+    if (l) legalModal(l.getAttribute('data-legal'));
+  });
+
+  /* ==========================================================================
+     INSCRIPTION
+     ========================================================================== */
+  var R = C.registration || {};
+  var sel = $('#regFormation'), feeBox = $('#feeBox'), regNotice = $('#regNotice'), embedBox = $('#embedBox'), embedBtn = $('#regEmbed');
+  sel.innerHTML = '<option value="">Choisissez une formation…</option>' + formations.map(function (f) { return '<option value="' + esc(f.id) + '">' + esc(f.title) + '</option>'; }).join('');
+
+  function updateFees() {
+    var f = byId(sel.value);
+    if (!f) { feeBox.innerHTML = '<p class="feebox__hint">Sélectionnez une formation pour voir les frais à régler.</p>'; }
+    else {
+      feeBox.innerHTML =
+        '<p class="feebox__t">' + esc(f.title) + '</p><div class="feebox__row">' +
+        '<div class="feebox__i"><small>Frais d\'inscription</small>' + (f.registrationFee ? '<b>' + esc(f.registrationFee) + '</b>' : '<em>Non indiqués : contactez-nous</em>') + '</div>' +
+        '<div class="feebox__i"><small>Frais de participation</small>' + (f.participationFee ? '<b>' + esc(f.participationFee) + '</b>' : '<em>Non indiqués : contactez-nous</em>') + '</div>' +
+        '<div class="feebox__i"><small>Durée</small><em>' + esc(f.duration || '') + '</em></div></div>';
+    }
+    $('#regWa').href = waLink(f ? 'Bonjour, j\'ai besoin d\'aide pour mon inscription à la formation « ' + f.title + ' ».' : 'Bonjour, j\'ai besoin d\'aide pour mon inscription à l\'Académie des Compétences.');
+  }
+  sel.addEventListener('change', function () { regNotice.hidden = true; updateFees(); if (!embedBox.hidden) loadEmbed(); });
+  updateFees();
+
+  function reserve(id) {
+    if (byId(id)) { sel.value = id; updateFees(); regNotice.hidden = true; }
+    var target = $('#inscription');
+    target.scrollIntoView({ behavior: reduce() ? 'auto' : 'smooth', block: 'start' });
+    setTimeout(function () { try { sel.focus({ preventScroll: true }); } catch (e) {} }, reduce() ? 0 : 700);
+  }
+  $$('a[href="#inscription"]').forEach(function (a) { a.addEventListener('click', function () { /* défilement natif */ }); });
+
+  function prefillParam() {
+    var f = byId(sel.value);
+    if (!f || !R.formationEntryId || !/viewform/.test(R.googleFormUrl || '')) return '';
+    return encodeURIComponent(R.formationEntryId) + '=' + encodeURIComponent(f.title);
+  }
+  function formUrl() {
+    var u = R.googleFormUrl, p = prefillParam();
+    if (u && p) u += (u.indexOf('?') > -1 ? '&' : '?') + 'usp=pp_url&' + p;
+    return u;
+  }
+  function notConfigured() {
+    var f = byId(sel.value);
+    regNotice.innerHTML = '<p>Le formulaire en ligne sera bientôt disponible. En attendant, envoyez votre demande par WhatsApp : l\'Académie vous guide pour l\'inscription et le paiement.</p>' +
+      '<a class="btn btn--emerald btn--sm" target="_blank" rel="noopener" href="' + esc(waLink(f ? 'Bonjour, je souhaite m\'inscrire à la formation « ' + f.title + ' ».' : 'Bonjour, je souhaite m\'inscrire à une formation de l\'Académie des Compétences.')) + '">' + icon('chat') + ' S\'inscrire par WhatsApp</a>';
+    regNotice.hidden = false;
+    if (window.console) console.info('[Académie] Renseignez registration.googleFormUrl dans assets/config.js pour activer le formulaire Google Forms.');
+  }
+  $('#regGo').addEventListener('click', function () {
+    var u = formUrl();
+    if (!u) { notConfigured(); return; }
+    regNotice.innerHTML = '<p>Le formulaire s\'est ouvert dans un nouvel onglet. N\'oubliez pas d\'y joindre votre reçu de paiement.</p><a class="btn btn--gold btn--sm" target="_blank" rel="noopener" href="' + esc(u) + '">Rouvrir le formulaire</a>';
+    regNotice.hidden = false;
+    var a = doc.createElement('a'); a.href = u; a.target = '_blank'; a.rel = 'noopener'; doc.body.appendChild(a); a.click(); doc.body.removeChild(a);
+  });
+  function loadEmbed() {
+    var u = R.googleFormEmbedUrl; if (!u) return;
+    var p = prefillParam(); if (p) u += (u.indexOf('?') > -1 ? '&' : '?') + p;
+    embedBox.innerHTML = '<iframe title="Formulaire d\'inscription" src="' + esc(u) + '" loading="lazy">Chargement…</iframe>';
+  }
+  if (R.googleFormEmbedUrl) {
+    embedBtn.hidden = false;
+    embedBtn.addEventListener('click', function () {
+      var show = embedBox.hidden;
+      embedBox.hidden = !show;
+      embedBtn.textContent = show ? 'Masquer le formulaire' : 'Afficher le formulaire ici';
+      if (show) { loadEmbed(); embedBox.scrollIntoView({ behavior: reduce() ? 'auto' : 'smooth', block: 'start' }); }
+    });
+  }
+
+  /* ==========================================================================
+     GALERIE : vidéos + photos + visionneuse
+     ========================================================================== */
+  var vids = $('#vids');
+  (C.videos || []).forEach(function (v) {
+    var d = doc.createElement('div'); d.className = 'vid';
+    d.innerHTML = '<img class="vid__poster" src="' + esc(v.poster || '') + '" alt="" loading="lazy" decoding="async">' +
+      '<span class="vid__shade"></span>' +
+      '<button type="button" class="vid__play" aria-label="Lire la vidéo : ' + esc(v.title || '') + '">' + icon('play') + '</button>' +
+      '<p class="vid__cap">' + esc(v.title || '') + '</p>';
+    $('.vid__play', d).addEventListener('click', function () {
+      var vid = doc.createElement('video');
+      vid.src = v.src; vid.controls = true; vid.autoplay = true; vid.playsInline = true; vid.setAttribute('playsinline', ''); vid.preload = 'auto';
+      if (v.poster) vid.poster = v.poster;
+      vid.setAttribute('aria-label', v.title || 'Vidéo');
+      d.innerHTML = ''; d.appendChild(vid);
+      var pr = vid.play(); if (pr && pr.catch) pr.catch(function () {});
+    });
+    vids.appendChild(d);
+  });
+
+  var photos = C.photos || [], phWrap = $('#photos');
+  phWrap.innerHTML = photos.map(function (p, i) {
+    return '<button type="button" class="ph reveal" data-ph="' + i + '" aria-label="Agrandir la photo : ' + esc(p.alt || '') + '">' +
+      '<img src="' + esc(p.thumb || p.src) + '" alt="' + esc(p.alt || '') + '" loading="lazy" decoding="async" data-parallax="0.05">' +
+      '<span class="ph__zoom">' + icon('zoom') + '</span></button>';
+  }).join('');
+
+  var lb = $('#lb'), lbImg = $('#lbImg'), lbCap = $('#lbCap'), lbFig = $('#lbFig'), cur = 0, lbReturn = null;
+  function showPhoto(i, instant) {
+    cur = (i + photos.length) % photos.length;
+    var p = photos[cur];
+    function apply() {
+      lbImg.src = p.src; lbImg.alt = p.alt || '';
+      lbCap.textContent = (p.alt || '') + '  (' + (cur + 1) + '/' + photos.length + ')';
+      lbFig.classList.remove('is-swap');
+    }
+    if (instant || reduce()) { apply(); } else { lbFig.classList.add('is-swap'); setTimeout(apply, 160); }
+    [1, -1].forEach(function (d) { var n = photos[(cur + d + photos.length) % photos.length]; var im = new Image(); im.src = n.src; });
+  }
+  function openLb(i) { lbReturn = doc.activeElement; lb.hidden = false; lockScroll(); showPhoto(i, true); $('#lbClose').focus({ preventScroll: true }); }
+  function closeLb() { if (lb.hidden) return; lb.hidden = true; lbImg.removeAttribute('src'); unlockScroll(); if (lbReturn && lbReturn.focus) try { lbReturn.focus({ preventScroll: true }); } catch (e) {} }
+  phWrap.addEventListener('click', function (e) { var b = e.target.closest('[data-ph]'); if (b) openLb(+b.getAttribute('data-ph')); });
+  $('#lbClose').addEventListener('click', closeLb);
+  $('#lbPrev').addEventListener('click', function () { showPhoto(cur - 1); });
+  $('#lbNext').addEventListener('click', function () { showPhoto(cur + 1); });
+  lb.addEventListener('click', function (e) { if (e.target === lb || e.target === lbFig) closeLb(); });
+  var tx = null, ty = null;
+  lb.addEventListener('touchstart', function (e) { if (e.touches.length === 1) { tx = e.touches[0].clientX; ty = e.touches[0].clientY; } }, { passive: true });
+  lb.addEventListener('touchend', function (e) {
+    if (tx == null) return;
+    var dx = e.changedTouches[0].clientX - tx, dy = e.changedTouches[0].clientY - ty; tx = ty = null;
+    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.3) showPhoto(cur + (dx < 0 ? 1 : -1));
+  }, { passive: true });
+
+  /* clavier : Échap, flèches, piège de focus */
+  doc.addEventListener('keydown', function (e) {
+    if (!lb.hidden) {
+      if (e.key === 'Escape') { closeLb(); }
+      else if (e.key === 'ArrowLeft') { showPhoto(cur - 1); }
+      else if (e.key === 'ArrowRight') { showPhoto(cur + 1); }
+      else if (e.key === 'Tab') { trapFocus(e, lb); }
+      return;
+    }
+    if (!modal.hidden) {
+      if (e.key === 'Escape') closeModal(); else if (e.key === 'Tab') trapFocus(e, panel);
+      return;
+    }
+    if (e.key === 'Escape' && nav.classList.contains('is-open')) { closeMenu(); burger.focus(); }
+  });
+  function trapFocus(e, box) {
+    var f = $$('button,a[href],input,select,textarea,[tabindex]:not([tabindex="-1"])', box).filter(function (n) { return !n.disabled && n.offsetParent !== null; });
+    if (!f.length) return;
+    var first = f[0], last = f[f.length - 1];
+    if (e.shiftKey && doc.activeElement === first) { e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && doc.activeElement === last) { e.preventDefault(); first.focus(); }
+  }
+
+  /* ==========================================================================
+     PRÉSENTATION OFFICIELLE (facultative) ET CARTE
+     ========================================================================== */
+  (function () {
+    var box = $('#presentation'), p = C.presentation || {};
+    if (p.url && p.type === 'video') { box.className = 'presentation presentation--filled reveal'; box.innerHTML = '<video controls preload="metadata" playsinline src="' + esc(p.url) + '"></video>'; }
+    else if (p.url) { box.innerHTML = icon('external') + '<div><strong>Présentation officielle de l\'Académie</strong><a href="' + esc(p.url) + '" target="_blank" rel="noopener">Consulter le document</a></div>'; }
+    else { box.hidden = true; }
+    var mb = $('#mapBox');
+    if (ct.mapEmbedUrl) { mb.innerHTML = '<iframe title="Localisation de l\'Académie des Compétences" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="' + esc(ct.mapEmbedUrl) + '"></iframe>'; }
+    else { mb.innerHTML = '<div class="mapph">' + icon('pin') + '<strong>' + esc(ct.address || '') + '</strong><a class="btn btn--gold btn--sm" target="_blank" rel="noopener" href="' + esc(mapsHref) + '">Ouvrir dans Google Maps</a></div>'; }
+  })();
+
+  /* ---------- Copier le numéro ---------- */
+  $('#ctCopy').addEventListener('click', function () {
+    var b = this, txt = ct.phone || '', old = 'Copier le numéro';
+    function done(ok) { b.textContent = ok ? 'Numéro copié' : 'Sélectionnez le numéro ci-dessus'; setTimeout(function () { b.textContent = old; }, 2200); }
+    try { navigator.clipboard.writeText(txt).then(function () { done(true); }, function () { done(false); }); } catch (e) { done(false); }
+  });
+
+  /* ==========================================================================
+     FORMULAIRE DE CONTACT (facultatif) : message préparé dans WhatsApp
+     ========================================================================== */
+  var cform = $('#cform');
+  function fieldErr(id, msg) { var e = $('#' + id + 'E'), f = $('#' + id).closest('.field'); e.textContent = msg || ''; f.classList.toggle('has-err', !!msg); return !msg; }
+  cform.addEventListener('submit', function (e) {
+    e.preventDefault();
+    $('#cfOk').textContent = '';
+    if ($('#cfWeb').value) return; // anti-robot : champ piège
+    var name = $('#cfName').value.trim(), contact = $('#cfContact').value.trim(), msg = $('#cfMsg').value.trim();
+    var ok = true;
+    ok = fieldErr('cfName', name.length < 2 ? 'Indiquez votre nom (2 caractères minimum).' : '') && ok;
+    var okContact = !contact || /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(contact) || /^\+?[0-9][0-9\s().-]{6,}$/.test(contact);
+    ok = fieldErr('cfContact', okContact ? '' : 'Entrez un numéro de téléphone ou une adresse e-mail valide.') && ok;
+    ok = fieldErr('cfMsg', msg.length < 10 ? 'Écrivez votre message (10 caractères minimum).' : '') && ok;
+    if (!ok) { var bad = $('.has-err input, .has-err textarea', cform); if (bad) bad.focus(); return; }
+    var text = 'Bonjour, je suis ' + name + (contact ? ' (' + contact + ')' : '') + '.\n' + msg;
+    var a = doc.createElement('a'); a.href = waLink(text); a.target = '_blank'; a.rel = 'noopener'; doc.body.appendChild(a); a.click(); doc.body.removeChild(a);
+    $('#cfOk').textContent = 'Votre message est prêt dans WhatsApp. Appuyez sur « Envoyer » pour le transmettre.';
+    cform.reset();
+  });
+
+  /* ==========================================================================
+     ANIMATIONS AU DÉFILEMENT
+     ========================================================================== */
+  function splitWords(el) {
+    var n = 0;
+    (function walk(node) {
+      Array.prototype.slice.call(node.childNodes).forEach(function (c) {
+        if (c.nodeType === 3) {
+          var frag = doc.createDocumentFragment();
+          c.textContent.split(/(\s+)/).forEach(function (part) {
+            if (!part) return;
+            if (/^\s+$/.test(part)) { frag.appendChild(doc.createTextNode(' ')); return; }
+            var w = doc.createElement('span'); w.className = 'w';
+            var s = doc.createElement('span'); s.style.setProperty('--i', n++); s.textContent = part;
+            w.appendChild(s); frag.appendChild(w);
+          });
+          node.replaceChild(frag, c);
+        } else if (c.nodeType === 1) { walk(c); }
+      });
+    })(el);
+  }
+  $$('.split').forEach(function (el) {
+    el.setAttribute('aria-label', el.textContent.replace(/\s+/g, ' ').trim());
+    splitWords(el);
+    $$('.w', el).forEach(function (w) { w.setAttribute('aria-hidden', 'true'); });
+    $$('.gold', el).forEach(function (g) { g.classList.add('has-split'); });
+  });
+
+  var ioReveal, ioLit;
+  function startReveals() {
+    var splits = $$('.split'), items = $$('.reveal');
+    if (!('IntersectionObserver' in window) || reduce()) {
+      splits.forEach(function (s) { s.classList.add('is-in'); }); items.forEach(function (s) { s.classList.add('is-in'); });
+    } else {
+      ioReveal = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('is-in'); ioReveal.unobserve(en.target); } });
+      }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+      splits.concat(items).forEach(function (el) {
+        var sibs = el.parentElement ? Array.prototype.indexOf.call(el.parentElement.children, el) : 0;
+        if (el.classList.contains('reveal') && !el.style.getPropertyValue('--rd')) el.style.setProperty('--rd', (Math.min(sibs, 5) * 0.06) + 's');
+        ioReveal.observe(el);
+      });
+      setTimeout(function () { splits.concat(items).forEach(function (el) { if (!el.classList.contains('is-in')) { var r = el.getBoundingClientRect(); if (r.top < innerHeight && r.bottom > 0) el.classList.add('is-in'); } }); }, 400);
+    }
+    /* formation éclairée quand elle traverse le centre de l'écran */
+    if ('IntersectionObserver' in window) {
+      ioLit = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) { en.target.classList.toggle('is-lit', en.isIntersecting); });
+      }, { rootMargin: '-38% 0px -38% 0px', threshold: 0 });
+      $$('.tl__item').forEach(function (el) { ioLit.observe(el); });
+    } else { $$('.tl__item').forEach(function (el) { el.classList.add('is-lit'); }); }
+  }
+
+  /* ligne de la frise + parallaxe très légère + état de l'en-tête (un seul rAF) */
+  var fill = $('#tlFill'), tlRail = $('.tl__rail'), ticking = false, parallaxEls = $$('[data-parallax]');
+  function updateScrollFx() {
+    ticking = false;
+    var vh = window.innerHeight, y = window.pageYOffset || root.scrollTop;
+    hdr.classList.toggle('is-scrolled', y > 20);
+    var r = timeline.getBoundingClientRect();
+    var p = clamp((vh * 0.55 - r.top) / Math.max(1, r.height), 0, 1);
+    fill.style.transform = 'scaleY(' + p.toFixed(4) + ')';
+    if (reduce()) return;
+    parallaxEls.forEach(function (el) {
+      var b = el.getBoundingClientRect();
+      if (b.bottom < -60 || b.top > vh + 60) return;
+      var k = parseFloat(el.getAttribute('data-parallax')) || 0.05;
+      var off = ((b.top + b.height / 2) - vh / 2) * -k;
+      el.style.setProperty('--py', clamp(off, -22, 22).toFixed(1) + 'px');
+      if (el.classList.contains('orb')) el.style.transform = 'translate3d(0,' + (off * 3).toFixed(1) + 'px,0)';
+    });
+  }
+  function onScroll() { if (!ticking) { ticking = true; requestAnimationFrame(updateScrollFx); } }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+
+  /* lien actif dans le menu */
+  if ('IntersectionObserver' in window) {
+    var links = {}; $$('a[href^="#"]', nav).forEach(function (a) { links[a.getAttribute('href').slice(1)] = a; });
+    var ioNav = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { $$('a', nav).forEach(function (a) { a.classList.remove('is-active'); }); var a = links[en.target.id]; if (a) a.classList.add('is-active'); }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    ['apropos', 'formations', 'pourquoi', 'galerie', 'inscription', 'contact'].forEach(function (id) { var s = doc.getElementById(id); if (s) ioNav.observe(s); });
+  }
+  updateScrollFx();
+})();
+
+</script>
+</body>
+</html>
